@@ -1,0 +1,54 @@
+{
+  "release": "0.5.0",
+  "hotfix": 1,
+  "gate": "4a",
+  "status": "PASS_GATE4A",
+  "full_gate_status": "HOLD_GATE4_COMPLETION",
+  "package": {
+    "status": "PASS_PACKAGE",
+    "registered_files": 120,
+    "errors": []
+  },
+  "test_counts": {
+    "gate0": 32,
+    "gate1": 47,
+    "gate2": 35,
+    "gate3a_sqlite": 29,
+    "gate3b1_sqlite": 32,
+    "gate3b2_sqlite": 33
+  },
+  "http": {
+    "status": "PASS_HTTP_G4A",
+    "checks_passed": 7,
+    "backend": "sqlite-test"
+  },
+  "browser": {
+    "status": "PASS_BROWSER_G4A",
+    "checks": [
+      "login_wall",
+      "nominal_authorized_source",
+      "context_mutation_blocks",
+      "real_http_409_stale_decision",
+      "aba_reconfirmation_new_decision",
+      "unproven_outcome_refused",
+      "verified_outcome",
+      "controlled_export",
+      "blocked_manual_transfer",
+      "lexical_library",
+      "shared_read_only",
+      "separate_governance_roles",
+      "published_replacement_visible",
+      "mobile_width_keyboard_smoke",
+      "no_external_browser_requests_or_js_errors"
+    ],
+    "checks_passed": 15,
+    "synthetic_only": true,
+    "backend": "sqlite-test",
+    "transport": "HTTP loopback",
+    "external_requests": 0,
+    "js_errors": []
+  },
+  "errors": [],
+  "exit_code_reported": 0,
+  "provenance": "OPERATOR_REPORTED_SUMMARY_FROM_CHAT_NOT_RERUN"
+}

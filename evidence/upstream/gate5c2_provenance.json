@@ -1,0 +1,14 @@
+{
+  "kind": "OPERATOR_REPORTED_NOT_RERUN",
+  "source": "Operator PowerShell report 2026-12-04",
+  "report_sha256": "1a95a2b3c21e80839ad4778383e1112b03f39894694f30b28725902a8a9642dc",
+  "upstream_zip_sha256": "7b660477f5cfff76a22119f6ac41402d2fa0ae6e60dbed0b518c526dc3827463",
+  "changed_files": [
+    "apps/pcm_5c2/index.html",
+    "apps/pcm_5c2/pcm.js",
+    "packages/application/workspace.py",
+    "packages/domain/incident.py",
+    "packages/extraction/contract.py",
+    "tools/llm_worker.py"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS_BROWSER_G9B3_LIVE_HTTP_FIXTURE",
+  "checks": [
+    "one_click_maintenance",
+    "one_click_ai",
+    "one_click_escalation_mobile",
+    "created_in_a",
+    "other_visitor_isolated",
+    "refresh_preserves_session",
+    "reset_switches_own_scenario",
+    "logout_isolated",
+    "no_js_errors_external_requests_or_http_errors"
+  ],
+  "transport": "PLAYWRIGHT_UVICORN_LOOPBACK_HTTP",
+  "fixture_only": true,
+  "real_model_inference_executed": false,
+  "industrial_validation": false,
+  "http_errors": []
+}

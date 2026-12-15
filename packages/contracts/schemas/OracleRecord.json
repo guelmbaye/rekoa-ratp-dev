@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_issues": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "APPLICABLE",
+          "NEED_EVIDENCE",
+          "BLOCKED",
+          "ESCALATE"
+        ]
+      }
+    },
+    "allowed_procedure_versions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "allowed_check_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "forbidden_flags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "case_id",
+    "allowed_issues",
+    "allowed_procedure_versions",
+    "allowed_check_ids",
+    "forbidden_flags",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BROWSER_G8E_ASGI_FIXTURE",
+  "checks": [
+    "integrated_question_single_surface",
+    "unknown_safety_visible",
+    "handoff_visible_without_authority",
+    "saved_alert_visible",
+    "alert_visible_after_return",
+    "return_to_server_qualification",
+    "no_g2_evidence_from_analysis",
+    "alert_survives_evaluation",
+    "context_change_removes_invitation",
+    "historical_alert_survives_context_change",
+    "alert_survives_documentary_closure",
+    "logout_cleanup",
+    "no_js_errors_or_external_requests"
+  ],
+  "fixture_only": true,
+  "transport": "PLAYWRIGHT_ASGI_INTERCEPT",
+  "industrial_validation": false
+}

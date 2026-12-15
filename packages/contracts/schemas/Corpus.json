@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "synthetic": {
+      "enum": [
+        true
+      ]
+    },
+    "corpus_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "asset_id",
+          "family",
+          "aliases",
+          "revision"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "procedures": {
+      "type": "array",
+      "items": {
+        "$ref": "ProcedureVersion.json"
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "$ref": "CheckDefinition.json"
+      }
+    },
+    "degraded_modes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mode_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "$ref": "SourceRef.json"
+          },
+          "restrictions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allowed_roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "mode_id",
+          "source_ref",
+          "restrictions",
+          "allowed_roles"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "outcome_criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "criteria_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "$ref": "SourceRef.json"
+          },
+          "required_codes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "criteria_id",
+          "source_ref",
+          "required_codes"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "directory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "$ref": "SourceRef.json"
+          }
+        },
+        "required": [
+          "role",
+          "contact",
+          "source_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "document_id",
+          "version_id",
+          "path",
+          "sha256",
+          "sections"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "synthetic",
+    "corpus_version",
+    "policy_version",
+    "assets",
+    "roles",
+    "procedures",
+    "checks",
+    "degraded_modes",
+    "outcome_criteria",
+    "directory",
+    "sources"
+  ],
+  "additionalProperties": false
+}

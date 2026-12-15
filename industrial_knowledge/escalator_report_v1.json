@@ -1,0 +1,215 @@
+{
+  "version": "ESCALATOR-REPORT-KNOWLEDGE-1",
+  "family": "ESCALATOR",
+  "scope": "Formation fictive ; sources étrangères informatives seulement ; aucune procédure physique.",
+  "sources": {
+    "TSSA": {
+      "publisher": "TSSA (Ontario, Canada)",
+      "title": "Compliance Standards: Escalator Owners and Operators",
+      "url": "https://www.tssa.org/compliance-standards-escalator-owners-and-operators",
+      "accessed": "2026-12-14",
+      "kind": "PUBLIC_REGULATOR_GUIDANCE"
+    },
+    "CIBSE": {
+      "publisher": "CIBSE (Royaume-Uni)",
+      "title": "Top Tips 4 — Escalators and moving walks",
+      "url": "https://www.cibse.org/knowledge-research/knowledge-resources/engineering-guidance/cibse-top-tips/cibse-top-tips-4-escalators-and-moving-walks-2015/",
+      "accessed": "2026-12-14",
+      "kind": "PUBLIC_ENGINEERING_GUIDANCE"
+    }
+  },
+  "questions": [
+    {
+      "id": "safety",
+      "label": "Le compte rendu existant mentionne-t-il : Danger immédiat ou blessure ?",
+      "component": "Danger immédiat ou blessure",
+      "source": "TSSA",
+      "section": "Incident reporting"
+    },
+    {
+      "id": "stop",
+      "label": "Le compte rendu existant mentionne-t-il : Arrêt inattendu ?",
+      "component": "Arrêt inattendu",
+      "source": "TSSA",
+      "section": "Operation – Emergency Stop Button and Stopping Distance"
+    },
+    {
+      "id": "handrail",
+      "label": "Le compte rendu existant mentionne-t-il : Anomalie de main courante ?",
+      "component": "Anomalie de main courante",
+      "source": "TSSA",
+      "section": "Handrails"
+    },
+    {
+      "id": "steps",
+      "label": "Le compte rendu existant mentionne-t-il : Détérioration des marches ?",
+      "component": "Détérioration des marches",
+      "source": "TSSA",
+      "section": "Steps"
+    },
+    {
+      "id": "comb",
+      "label": "Le compte rendu existant mentionne-t-il : Anomalie des peignes ?",
+      "component": "Anomalie des peignes",
+      "source": "TSSA",
+      "section": "Combplates"
+    },
+    {
+      "id": "skirt",
+      "label": "Le compte rendu existant mentionne-t-il : Anomalie de plinthe ou balustrade ?",
+      "component": "Anomalie de plinthe ou balustrade",
+      "source": "TSSA",
+      "section": "Skirt Panels and Balustrades"
+    },
+    {
+      "id": "noise",
+      "label": "Le compte rendu existant mentionne-t-il : Bruit ou vibration inhabituel ?",
+      "component": "Bruit ou vibration inhabituel",
+      "source": "CIBSE",
+      "section": "Maintenance, examination and testing"
+    },
+    {
+      "id": "fault_log",
+      "label": "Le compte rendu existant mentionne-t-il : Journal de défauts disponible ?",
+      "component": "Journal de défauts disponible",
+      "source": "TSSA",
+      "section": "General"
+    },
+    {
+      "id": "prior_record",
+      "label": "Le compte rendu existant mentionne-t-il : Compte rendu de maintenance disponible ?",
+      "component": "Compte rendu de maintenance disponible",
+      "source": "CIBSE",
+      "section": "Maintenance, examination and testing"
+    }
+  ],
+  "domains": [
+    {
+      "id": "D-stop",
+      "question": "stop",
+      "label": "Arrêt inattendu",
+      "source": "TSSA",
+      "section": "Operation – Emergency Stop Button and Stopping Distance",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "D-handrail",
+      "question": "handrail",
+      "label": "Anomalie de main courante",
+      "source": "TSSA",
+      "section": "Handrails",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "D-steps",
+      "question": "steps",
+      "label": "Détérioration des marches",
+      "source": "TSSA",
+      "section": "Steps",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "D-comb",
+      "question": "comb",
+      "label": "Anomalie des peignes",
+      "source": "TSSA",
+      "section": "Combplates",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "D-skirt",
+      "question": "skirt",
+      "label": "Anomalie de plinthe ou balustrade",
+      "source": "TSSA",
+      "section": "Skirt Panels and Balustrades",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "D-noise",
+      "question": "noise",
+      "label": "Bruit ou vibration inhabituel",
+      "source": "CIBSE",
+      "section": "Maintenance, examination and testing",
+      "fact": "Catégorie documentaire issue du vocabulaire public de maintenance et de sécurité.",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "P-stop",
+      "label": "Arrêt inattendu",
+      "requires": {
+        "stop": "PRESENT"
+      },
+      "source": "TSSA",
+      "section": "Operation – Emergency Stop Button and Stopping Distance",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-handrail",
+      "label": "Anomalie de main courante",
+      "requires": {
+        "handrail": "PRESENT"
+      },
+      "source": "TSSA",
+      "section": "Handrails",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-steps",
+      "label": "Détérioration des marches",
+      "requires": {
+        "steps": "PRESENT"
+      },
+      "source": "TSSA",
+      "section": "Steps",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-comb",
+      "label": "Anomalie des peignes",
+      "requires": {
+        "comb": "PRESENT"
+      },
+      "source": "TSSA",
+      "section": "Combplates",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-skirt",
+      "label": "Anomalie de plinthe ou balustrade",
+      "requires": {
+        "skirt": "PRESENT"
+      },
+      "source": "TSSA",
+      "section": "Skirt Panels and Balustrades",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-noise",
+      "label": "Bruit ou vibration inhabituel",
+      "requires": {
+        "noise": "PRESENT"
+      },
+      "source": "CIBSE",
+      "section": "Maintenance, examination and testing",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    },
+    {
+      "id": "P-motion",
+      "label": "Arrêt et bruit/vibration concomitants",
+      "requires": {
+        "stop": "PRESENT",
+        "noise": "PRESENT"
+      },
+      "source": "CIBSE",
+      "section": "Maintenance, examination and testing",
+      "limit": "Profil de signalement conçu par ENTSI ; aucune causalité, mesure physique, procédure locale ou autorisation déduite."
+    }
+  ]
+}

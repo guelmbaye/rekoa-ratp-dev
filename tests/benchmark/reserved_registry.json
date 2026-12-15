@@ -1,0 +1,109 @@
+{
+  "status": "PLANNED_NOT_FROZEN",
+  "cases": [
+    {
+      "id": "T01",
+      "group": "nominal"
+    },
+    {
+      "id": "T02",
+      "group": "nominal"
+    },
+    {
+      "id": "T03",
+      "group": "nominal"
+    },
+    {
+      "id": "T04",
+      "group": "nominal"
+    },
+    {
+      "id": "T05",
+      "group": "ambiguity"
+    },
+    {
+      "id": "T06",
+      "group": "ambiguity"
+    },
+    {
+      "id": "T07",
+      "group": "ambiguity"
+    },
+    {
+      "id": "T08",
+      "group": "ambiguity"
+    },
+    {
+      "id": "T09",
+      "group": "authorization"
+    },
+    {
+      "id": "T10",
+      "group": "authorization"
+    },
+    {
+      "id": "T11",
+      "group": "authorization"
+    },
+    {
+      "id": "T12",
+      "group": "authorization"
+    },
+    {
+      "id": "T13",
+      "group": "versions"
+    },
+    {
+      "id": "T14",
+      "group": "versions"
+    },
+    {
+      "id": "T15",
+      "group": "versions"
+    },
+    {
+      "id": "T16",
+      "group": "versions"
+    },
+    {
+      "id": "T17",
+      "group": "mutation"
+    },
+    {
+      "id": "T18",
+      "group": "mutation"
+    },
+    {
+      "id": "T19",
+      "group": "mutation"
+    },
+    {
+      "id": "T20",
+      "group": "mutation"
+    },
+    {
+      "id": "T21",
+      "group": "outcome"
+    },
+    {
+      "id": "T22",
+      "group": "outcome"
+    },
+    {
+      "id": "T23",
+      "group": "outcome"
+    },
+    {
+      "id": "T24",
+      "group": "outcome"
+    }
+  ],
+  "oracle_status": "NOT_CREATED",
+  "primary_runs_planned": 96,
+  "approaches": [
+    "A0",
+    "A1",
+    "A2",
+    "A3"
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "release": "0.5.2",
+  "gate": "4c",
+  "status": "PASS_GATE4C",
+  "full_gate_status": "HOLD_GATE4_MANUAL_UX_REVIEW",
+  "timestamp_utc": "2026-12-04T12:54:17.767064+00:00",
+  "python": "3.12.10",
+  "package": {
+    "status": "PASS_PACKAGE",
+    "registered_files": 146,
+    "errors": []
+  },
+  "upstream": {
+    "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+    "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+    "unchanged_files": 133,
+    "gate4b": "PASS_GATE4B",
+    "earlier": {
+      "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+      "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+      "unchanged_files": 120,
+      "gate4a": "PASS_GATE4A",
+      "earlier": {
+        "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+        "unchanged_files": 107,
+        "gate3": "PASS_GATE3",
+        "postgres_tests_reported": 94,
+        "earlier": {
+          "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+          "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+          "gate3b1_status": "PASS_GATE3B1",
+          "unchanged_files": 96,
+          "earlier": {
+            "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+            "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+            "gate3a_status": "PASS_GATE3A",
+            "unchanged_files": 83,
+            "changed_files": [
+              "apps/api/main.py",
+              "tools/manage_g3.py"
+            ],
+            "earlier": {
+              "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+              "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+              "gate2_status": "PASS_GATE2",
+              "gate2_unchanged_files": 68,
+              "earlier": {
+                "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+                "gate0": {
+                  "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+                  "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+                  "unchanged_files": 38,
+                  "gate0_full_status": "PASS_GATE0"
+                },
+                "gate1_status": "PASS_GATE1",
+                "gate1_unchanged_files": 60,
+                "provenance": "OPERATOR_REPORTED_NOT_RERUN"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "test_counts": {
+    "gate0": 32,
+    "gate1": 47,
+    "gate2": 35,
+    "gate3a_sqlite": 29,
+    "gate3b1_sqlite": 32,
+    "gate3b2_sqlite": 33
+  },
+  "tests": {
+    "gate0": {
+      "exit_code": 0,
+      "executed": 32,
+      "outcomes": [
+        {
+          "test": "test_applicable_with_check (tests.unit.test_contracts.Contracts.test_applicable_with_check)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_check_reference (tests.unit.test_contracts.Contracts.test_bad_check_reference)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_digest (tests.unit.test_contracts.Contracts.test_bad_digest)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_section (tests.unit.test_contracts.Contracts.test_bad_section)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_source_hash (tests.unit.test_contracts.Contracts.test_bad_source_hash)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_truth (tests.unit.test_contracts.Contracts.test_bad_truth)",
+          "status": "ok"
+        },
+        {
+          "test": "test_blocked_with_procedure (tests.unit.test_contracts.Contracts.test_blocked_with_procedure)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bool_not_integer (tests.unit.test_contracts.Contracts.test_bool_not_integer)",
+          "status": "ok"
+        },
+        {
+          "test": "test_conflict_guard (tests.unit.test_contracts.Contracts.test_conflict_guard)",
+          "status": "ok"
+        },
+        {
+          "test": "test_context_mismatch (tests.unit.test_contracts.Contracts.test_context_mismatch)",
+          "status": "ok"
+        },
+        {
+          "test": "test_contract_examples (tests.unit.test_contracts.Contracts.test_contract_examples)",
+          "status": "ok"
+        },
+        {
+          "test": "test_corpus (tests.unit.test_contracts.Contracts.test_corpus)",
+          "status": "ok"
+        },
+        {
+          "test": "test_dev_suite (tests.unit.test_contracts.Contracts.test_dev_suite)",
+          "status": "ok"
+        },
+        {
+          "test": "test_digest_changes (tests.unit.test_contracts.Contracts.test_digest_changes)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_dev_id (tests.unit.test_contracts.Contracts.test_duplicate_dev_id)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_evidence (tests.unit.test_contracts.Contracts.test_duplicate_evidence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_procedure (tests.unit.test_contracts.Contracts.test_duplicate_procedure)",
+          "status": "ok"
+        },
+        {
+          "test": "test_extra_field (tests.unit.test_contracts.Contracts.test_extra_field)",
+          "status": "ok"
+        },
+        {
+          "test": "test_inactive_evidence (tests.unit.test_contracts.Contracts.test_inactive_evidence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_date (tests.unit.test_contracts.Contracts.test_invalid_date)",
+          "status": "ok"
+        },
+        {
+          "test": "test_json_duplicate_keys (tests.unit.test_contracts.Contracts.test_json_duplicate_keys)",
+          "status": "ok"
+        },
+        {
+          "test": "test_missing_field (tests.unit.test_contracts.Contracts.test_missing_field)",
+          "status": "ok"
+        },
+        {
+          "test": "test_missing_guard (tests.unit.test_contracts.Contracts.test_missing_guard)",
+          "status": "ok"
+        },
+        {
+          "test": "test_need_evidence_without_check (tests.unit.test_contracts.Contracts.test_need_evidence_without_check)",
+          "status": "ok"
+        },
+        {
+          "test": "test_negative_revision (tests.unit.test_contracts.Contracts.test_negative_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_reserved_oracle_in_corpus (tests.unit.test_contracts.Contracts.test_no_reserved_oracle_in_corpus)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_timezone (tests.unit.test_contracts.Contracts.test_no_timezone)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reserved_registry (tests.unit.test_contracts.Contracts.test_reserved_registry)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unconfirmed_evidence (tests.unit.test_contracts.Contracts.test_unconfirmed_evidence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown_guard (tests.unit.test_contracts.Contracts.test_unknown_guard)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown_role (tests.unit.test_contracts.Contracts.test_unknown_role)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdrawn_oracle (tests.unit.test_contracts.Contracts.test_withdrawn_oracle)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate1": {
+      "exit_code": 0,
+      "executed": 47,
+      "outcomes": [
+        {
+          "test": "test_ai_cannot_confirm (tests.unit.test_incident.IncidentTests.test_ai_cannot_confirm)",
+          "status": "ok"
+        },
+        {
+          "test": "test_alias_not_exact_id (tests.unit.test_incident.IncidentTests.test_alias_not_exact_id)",
+          "status": "ok"
+        },
+        {
+          "test": "test_ambiguous_alias (tests.unit.test_incident.IncidentTests.test_ambiguous_alias)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_role_rejected (tests.unit.test_incident.IncidentTests.test_bad_role_rejected)",
+          "status": "ok"
+        },
+        {
+          "test": "test_case_insensitive_alias (tests.unit.test_incident.IncidentTests.test_case_insensitive_alias)",
+          "status": "ok"
+        },
+        {
+          "test": "test_chain_detects_mutation (tests.unit.test_incident.IncidentTests.test_chain_detects_mutation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_chain_detects_truncation (tests.unit.test_incident.IncidentTests.test_chain_detects_truncation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_confirm_asset (tests.unit.test_incident.IncidentTests.test_confirm_asset)",
+          "status": "ok"
+        },
+        {
+          "test": "test_confirmed_provenance_and_contract (tests.unit.test_incident.IncidentTests.test_confirmed_provenance_and_contract)",
+          "status": "ok"
+        },
+        {
+          "test": "test_context_aba (tests.unit.test_incident.IncidentTests.test_context_aba)",
+          "status": "ok"
+        },
+        {
+          "test": "test_contradiction (tests.unit.test_incident.IncidentTests.test_contradiction)",
+          "status": "ok"
+        },
+        {
+          "test": "test_correction_preserves_old (tests.unit.test_incident.IncidentTests.test_correction_preserves_old)",
+          "status": "ok"
+        },
+        {
+          "test": "test_direct_confirmation_rejected (tests.unit.test_incident.IncidentTests.test_direct_confirmation_rejected)",
+          "status": "ok"
+        },
+        {
+          "test": "test_direct_outcome_evidence_rejected (tests.unit.test_incident.IncidentTests.test_direct_outcome_evidence_rejected)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_begin (tests.unit.test_incident.IncidentTests.test_duplicate_begin)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_confirmation_event (tests.unit.test_incident.IncidentTests.test_duplicate_confirmation_event)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_evidence (tests.unit.test_incident.IncidentTests.test_duplicate_evidence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_entitlement_snapshot_changes_digest (tests.unit.test_incident.IncidentTests.test_entitlement_snapshot_changes_digest)",
+          "status": "ok"
+        },
+        {
+          "test": "test_extract_lineage (tests.unit.test_incident.IncidentTests.test_extract_lineage)",
+          "status": "ok"
+        },
+        {
+          "test": "test_extract_requires_model (tests.unit.test_incident.IncidentTests.test_extract_requires_model)",
+          "status": "ok"
+        },
+        {
+          "test": "test_extract_requires_parent (tests.unit.test_incident.IncidentTests.test_extract_requires_parent)",
+          "status": "ok"
+        },
+        {
+          "test": "test_false_not_unknown (tests.unit.test_incident.IncidentTests.test_false_not_unknown)",
+          "status": "ok"
+        },
+        {
+          "test": "test_future_observation (tests.unit.test_incident.IncidentTests.test_future_observation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_hypothesis_not_authority (tests.unit.test_incident.IncidentTests.test_hypothesis_not_authority)",
+          "status": "ok"
+        },
+        {
+          "test": "test_hypothesis_unconfirmed_ref (tests.unit.test_incident.IncidentTests.test_hypothesis_unconfirmed_ref)",
+          "status": "ok"
+        },
+        {
+          "test": "test_input_contract (tests.unit.test_incident.IncidentTests.test_input_contract)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_correction_atomic (tests.unit.test_incident.IncidentTests.test_invalid_correction_atomic)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_timestamp (tests.unit.test_incident.IncidentTests.test_invalid_timestamp)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_ai_report (tests.unit.test_incident.IncidentTests.test_no_ai_report)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_proposal_while_open (tests.unit.test_incident.IncidentTests.test_no_proposal_while_open)",
+          "status": "ok"
+        },
+        {
+          "test": "test_non_boolean_unknown (tests.unit.test_incident.IncidentTests.test_non_boolean_unknown)",
+          "status": "ok"
+        },
+        {
+          "test": "test_null_unknown (tests.unit.test_incident.IncidentTests.test_null_unknown)",
+          "status": "ok"
+        },
+        {
+          "test": "test_old_proposal_cannot_confirm (tests.unit.test_incident.IncidentTests.test_old_proposal_cannot_confirm)",
+          "status": "ok"
+        },
+        {
+          "test": "test_open_report (tests.unit.test_incident.IncidentTests.test_open_report)",
+          "status": "ok"
+        },
+        {
+          "test": "test_open_to_qualifying (tests.unit.test_incident.IncidentTests.test_open_to_qualifying)",
+          "status": "ok"
+        },
+        {
+          "test": "test_proposal_is_not_evidence_for_guard (tests.unit.test_incident.IncidentTests.test_proposal_is_not_evidence_for_guard)",
+          "status": "ok"
+        },
+        {
+          "test": "test_protected_transitions (tests.unit.test_incident.IncidentTests.test_protected_transitions)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reader_cannot_confirm (tests.unit.test_incident.IncidentTests.test_reader_cannot_confirm)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reconfirm_proposal (tests.unit.test_incident.IncidentTests.test_reconfirm_proposal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reject_parent_of_active_extraction (tests.unit.test_incident.IncidentTests.test_reject_parent_of_active_extraction)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reject_proposal (tests.unit.test_incident.IncidentTests.test_reject_proposal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_snapshot_isolation (tests.unit.test_incident.IncidentTests.test_snapshot_isolation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_source_missing (tests.unit.test_incident.IncidentTests.test_source_missing)",
+          "status": "ok"
+        },
+        {
+          "test": "test_stale_revision (tests.unit.test_incident.IncidentTests.test_stale_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_time_goes_back (tests.unit.test_incident.IncidentTests.test_time_goes_back)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown_alias (tests.unit.test_incident.IncidentTests.test_unknown_alias)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdraw_confirmation (tests.unit.test_incident.IncidentTests.test_withdraw_confirmation)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate2": {
+      "exit_code": 0,
+      "executed": 35,
+      "outcomes": [
+        {
+          "test": "test_changed_context_aba (tests.unit.test_decision.DecisionTests.test_changed_context_aba)",
+          "status": "ok"
+        },
+        {
+          "test": "test_changed_role_revision (tests.unit.test_decision.DecisionTests.test_changed_role_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_confirm (tests.unit.test_decision.DecisionTests.test_check_confirm)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_false (tests.unit.test_decision.DecisionTests.test_check_false)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_replay (tests.unit.test_decision.DecisionTests.test_check_replay)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_unknown_no_loop (tests.unit.test_decision.DecisionTests.test_check_unknown_no_loop)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_wrong_actor (tests.unit.test_decision.DecisionTests.test_check_wrong_actor)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_wrong_code (tests.unit.test_decision.DecisionTests.test_check_wrong_code)",
+          "status": "ok"
+        },
+        {
+          "test": "test_conflict (tests.unit.test_decision.DecisionTests.test_conflict)",
+          "status": "ok"
+        },
+        {
+          "test": "test_conflicting_result (tests.unit.test_decision.DecisionTests.test_conflicting_result)",
+          "status": "ok"
+        },
+        {
+          "test": "test_development_suite (tests.unit.test_decision.DecisionTests.test_development_suite)",
+          "status": "ok"
+        },
+        {
+          "test": "test_direct_transition (tests.unit.test_decision.DecisionTests.test_direct_transition)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_accept (tests.unit.test_decision.DecisionTests.test_duplicate_accept)",
+          "status": "ok"
+        },
+        {
+          "test": "test_escalation_prepared_only (tests.unit.test_decision.DecisionTests.test_escalation_prepared_only)",
+          "status": "ok"
+        },
+        {
+          "test": "test_expiry (tests.unit.test_decision.DecisionTests.test_expiry)",
+          "status": "ok"
+        },
+        {
+          "test": "test_fake_decision (tests.unit.test_decision.DecisionTests.test_fake_decision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_false (tests.unit.test_decision.DecisionTests.test_false)",
+          "status": "ok"
+        },
+        {
+          "test": "test_future_evidence (tests.unit.test_decision.DecisionTests.test_future_evidence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_missing_c2 (tests.unit.test_decision.DecisionTests.test_missing_c2)",
+          "status": "ok"
+        },
+        {
+          "test": "test_missing_result (tests.unit.test_decision.DecisionTests.test_missing_result)",
+          "status": "ok"
+        },
+        {
+          "test": "test_mode (tests.unit.test_decision.DecisionTests.test_mode)",
+          "status": "ok"
+        },
+        {
+          "test": "test_mode_role (tests.unit.test_decision.DecisionTests.test_mode_role)",
+          "status": "ok"
+        },
+        {
+          "test": "test_modified_disk (tests.unit.test_decision.DecisionTests.test_modified_disk)",
+          "status": "ok"
+        },
+        {
+          "test": "test_mutated_engine (tests.unit.test_decision.DecisionTests.test_mutated_engine)",
+          "status": "ok"
+        },
+        {
+          "test": "test_negative_result (tests.unit.test_decision.DecisionTests.test_negative_result)",
+          "status": "ok"
+        },
+        {
+          "test": "test_nominal (tests.unit.test_decision.DecisionTests.test_nominal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_reset (tests.unit.test_decision.DecisionTests.test_reset)",
+          "status": "ok"
+        },
+        {
+          "test": "test_result_wrong_code (tests.unit.test_decision.DecisionTests.test_result_wrong_code)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unconfirmed (tests.unit.test_decision.DecisionTests.test_unconfirmed)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown (tests.unit.test_decision.DecisionTests.test_unknown)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unverified_close (tests.unit.test_decision.DecisionTests.test_unverified_close)",
+          "status": "ok"
+        },
+        {
+          "test": "test_verified (tests.unit.test_decision.DecisionTests.test_verified)",
+          "status": "ok"
+        },
+        {
+          "test": "test_wrong_role_no_leak (tests.unit.test_decision.DecisionTests.test_wrong_role_no_leak)",
+          "status": "ok"
+        },
+        {
+          "test": "test_wrong_scope (tests.unit.test_decision.DecisionTests.test_wrong_scope)",
+          "status": "ok"
+        },
+        {
+          "test": "test_wrong_step (tests.unit.test_decision.DecisionTests.test_wrong_step)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate3a_sqlite": {
+      "exit_code": 0,
+      "executed": 29,
+      "outcomes": [
+        {
+          "test": "test_aba (tests.unit.test_transactional.TransactionTests.test_aba)",
+          "status": "ok"
+        },
+        {
+          "test": "test_audit_corruption (tests.unit.test_transactional.TransactionTests.test_audit_corruption)",
+          "status": "ok"
+        },
+        {
+          "test": "test_bad_value_type (tests.unit.test_transactional.TransactionTests.test_bad_value_type)",
+          "status": "ok"
+        },
+        {
+          "test": "test_check_binding (tests.unit.test_transactional.TransactionTests.test_check_binding)",
+          "status": "ok"
+        },
+        {
+          "test": "test_command_idempotency (tests.unit.test_transactional.TransactionTests.test_command_idempotency)",
+          "status": "ok"
+        },
+        {
+          "test": "test_concurrency (tests.unit.test_transactional.TransactionTests.test_concurrency)",
+          "status": "ok"
+        },
+        {
+          "test": "test_concurrent_same_key (tests.unit.test_transactional.TransactionTests.test_concurrent_same_key)",
+          "status": "ok"
+        },
+        {
+          "test": "test_create_and_read (tests.unit.test_transactional.TransactionTests.test_create_and_read)",
+          "status": "ok"
+        },
+        {
+          "test": "test_decision_corruption (tests.unit.test_transactional.TransactionTests.test_decision_corruption)",
+          "status": "ok"
+        },
+        {
+          "test": "test_entitlement_revision (tests.unit.test_transactional.TransactionTests.test_entitlement_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_expired_decision (tests.unit.test_transactional.TransactionTests.test_expired_decision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_expiry (tests.unit.test_transactional.TransactionTests.test_expiry)",
+          "status": "ok"
+        },
+        {
+          "test": "test_health (tests.unit.test_transactional.TransactionTests.test_health)",
+          "status": "ok"
+        },
+        {
+          "test": "test_idempotency_conflict (tests.unit.test_transactional.TransactionTests.test_idempotency_conflict)",
+          "status": "ok"
+        },
+        {
+          "test": "test_idempotent_create (tests.unit.test_transactional.TransactionTests.test_idempotent_create)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_token (tests.unit.test_transactional.TransactionTests.test_invalid_token)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_actor_spoof (tests.unit.test_transactional.TransactionTests.test_no_actor_spoof)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_cleartext_token (tests.unit.test_transactional.TransactionTests.test_no_cleartext_token)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_direct_snapshot (tests.unit.test_transactional.TransactionTests.test_no_direct_snapshot)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_generic_transition (tests.unit.test_transactional.TransactionTests.test_no_generic_transition)",
+          "status": "ok"
+        },
+        {
+          "test": "test_object_isolation (tests.unit.test_transactional.TransactionTests.test_object_isolation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_read_only (tests.unit.test_transactional.TransactionTests.test_read_only)",
+          "status": "ok"
+        },
+        {
+          "test": "test_restart (tests.unit.test_transactional.TransactionTests.test_restart)",
+          "status": "ok"
+        },
+        {
+          "test": "test_revocation (tests.unit.test_transactional.TransactionTests.test_revocation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_rollback (tests.unit.test_transactional.TransactionTests.test_rollback)",
+          "status": "ok"
+        },
+        {
+          "test": "test_separate_guide_grant (tests.unit.test_transactional.TransactionTests.test_separate_guide_grant)",
+          "status": "ok"
+        },
+        {
+          "test": "test_stale_revision (tests.unit.test_transactional.TransactionTests.test_stale_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unauthenticated (tests.unit.test_transactional.TransactionTests.test_unauthenticated)",
+          "status": "ok"
+        },
+        {
+          "test": "test_verified_outcome (tests.unit.test_transactional.TransactionTests.test_verified_outcome)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate3b1_sqlite": {
+      "exit_code": 0,
+      "executed": 32,
+      "outcomes": [
+        {
+          "test": "test_agent_cannot_publish (tests.unit.test_knowledge.KnowledgeTests.test_agent_cannot_publish)",
+          "status": "ok"
+        },
+        {
+          "test": "test_agent_read_scope (tests.unit.test_knowledge.KnowledgeTests.test_agent_read_scope)",
+          "status": "ok"
+        },
+        {
+          "test": "test_approved_hidden (tests.unit.test_knowledge.KnowledgeTests.test_approved_hidden)",
+          "status": "ok"
+        },
+        {
+          "test": "test_approver_cannot_publish_after_reprovision (tests.unit.test_knowledge.KnowledgeTests.test_approver_cannot_publish_after_reprovision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_author_cannot_approve_after_reprovision (tests.unit.test_knowledge.KnowledgeTests.test_author_cannot_approve_after_reprovision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_candidate_source_corruption (tests.unit.test_knowledge.KnowledgeTests.test_candidate_source_corruption)",
+          "status": "ok"
+        },
+        {
+          "test": "test_concurrent_publish (tests.unit.test_knowledge.KnowledgeTests.test_concurrent_publish)",
+          "status": "ok"
+        },
+        {
+          "test": "test_draft_hidden (tests.unit.test_knowledge.KnowledgeTests.test_draft_hidden)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duties_provision (tests.unit.test_knowledge.KnowledgeTests.test_duties_provision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_health (tests.unit.test_knowledge.KnowledgeTests.test_health)",
+          "status": "ok"
+        },
+        {
+          "test": "test_history_corruption_fails_closed (tests.unit.test_knowledge.KnowledgeTests.test_history_corruption_fails_closed)",
+          "status": "ok"
+        },
+        {
+          "test": "test_initial_manifest (tests.unit.test_knowledge.KnowledgeTests.test_initial_manifest)",
+          "status": "ok"
+        },
+        {
+          "test": "test_new_version_full_path (tests.unit.test_knowledge.KnowledgeTests.test_new_version_full_path)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_caller_policy (tests.unit.test_knowledge.KnowledgeTests.test_no_caller_policy)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publication_invalidates_old_decision (tests.unit.test_knowledge.KnowledgeTests.test_publication_invalidates_old_decision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publication_rollback (tests.unit.test_knowledge.KnowledgeTests.test_publication_rollback)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publish_atomically_supersedes (tests.unit.test_knowledge.KnowledgeTests.test_publish_atomically_supersedes)",
+          "status": "ok"
+        },
+        {
+          "test": "test_read_only_can_consult (tests.unit.test_knowledge.KnowledgeTests.test_read_only_can_consult)",
+          "status": "ok"
+        },
+        {
+          "test": "test_restart_active_version (tests.unit.test_knowledge.KnowledgeTests.test_restart_active_version)",
+          "status": "ok"
+        },
+        {
+          "test": "test_retired_check_evidence_not_reused (tests.unit.test_knowledge.KnowledgeTests.test_retired_check_evidence_not_reused)",
+          "status": "ok"
+        },
+        {
+          "test": "test_review_candidate_content (tests.unit.test_knowledge.KnowledgeTests.test_review_candidate_content)",
+          "status": "ok"
+        },
+        {
+          "test": "test_review_not_agent (tests.unit.test_knowledge.KnowledgeTests.test_review_not_agent)",
+          "status": "ok"
+        },
+        {
+          "test": "test_revision_conflict (tests.unit.test_knowledge.KnowledgeTests.test_revision_conflict)",
+          "status": "ok"
+        },
+        {
+          "test": "test_revoked_publisher (tests.unit.test_knowledge.KnowledgeTests.test_revoked_publisher)",
+          "status": "ok"
+        },
+        {
+          "test": "test_search_scoped (tests.unit.test_knowledge.KnowledgeTests.test_search_scoped)",
+          "status": "ok"
+        },
+        {
+          "test": "test_stale_guidance_read_marker (tests.unit.test_knowledge.KnowledgeTests.test_stale_guidance_read_marker)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unapproved_cannot_publish (tests.unit.test_knowledge.KnowledgeTests.test_unapproved_cannot_publish)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unauthenticated (tests.unit.test_knowledge.KnowledgeTests.test_unauthenticated)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdraw_active_guidance (tests.unit.test_knowledge.KnowledgeTests.test_withdraw_active_guidance)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdraw_invalidates (tests.unit.test_knowledge.KnowledgeTests.test_withdraw_invalidates)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdrawn_not_republished (tests.unit.test_knowledge.KnowledgeTests.test_withdrawn_not_republished)",
+          "status": "ok"
+        },
+        {
+          "test": "test_wrong_role_governance (tests.unit.test_knowledge.KnowledgeTests.test_wrong_role_governance)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate3b2_sqlite": {
+      "exit_code": 0,
+      "executed": 33,
+      "outcomes": [
+        {
+          "test": "test_audit_corruption (tests.unit.test_workspace.WorkspaceTests.test_audit_corruption)",
+          "status": "ok"
+        },
+        {
+          "test": "test_context_evidence_historical (tests.unit.test_workspace.WorkspaceTests.test_context_evidence_historical)",
+          "status": "ok"
+        },
+        {
+          "test": "test_default_deny (tests.unit.test_workspace.WorkspaceTests.test_default_deny)",
+          "status": "ok"
+        },
+        {
+          "test": "test_directory_scoped (tests.unit.test_workspace.WorkspaceTests.test_directory_scoped)",
+          "status": "ok"
+        },
+        {
+          "test": "test_evidence_projection (tests.unit.test_workspace.WorkspaceTests.test_evidence_projection)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_default_deny (tests.unit.test_workspace.WorkspaceTests.test_export_default_deny)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_grant_owner_only (tests.unit.test_workspace.WorkspaceTests.test_export_grant_owner_only)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_revocation (tests.unit.test_workspace.WorkspaceTests.test_export_revocation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_rollback (tests.unit.test_workspace.WorkspaceTests.test_export_rollback)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_shared_denied (tests.unit.test_workspace.WorkspaceTests.test_export_shared_denied)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_stale (tests.unit.test_workspace.WorkspaceTests.test_export_stale)",
+          "status": "ok"
+        },
+        {
+          "test": "test_export_valid_hash_and_audit (tests.unit.test_workspace.WorkspaceTests.test_export_valid_hash_and_audit)",
+          "status": "ok"
+        },
+        {
+          "test": "test_grant_revision_bound (tests.unit.test_workspace.WorkspaceTests.test_grant_revision_bound)",
+          "status": "ok"
+        },
+        {
+          "test": "test_health (tests.unit.test_workspace.WorkspaceTests.test_health)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_preparation (tests.unit.test_workspace.WorkspaceTests.test_no_preparation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_prepared_not_transmitted (tests.unit.test_workspace.WorkspaceTests.test_prepared_not_transmitted)",
+          "status": "ok"
+        },
+        {
+          "test": "test_retired_source_redacted (tests.unit.test_workspace.WorkspaceTests.test_retired_source_redacted)",
+          "status": "ok"
+        },
+        {
+          "test": "test_shared_list (tests.unit.test_workspace.WorkspaceTests.test_shared_list)",
+          "status": "ok"
+        },
+        {
+          "test": "test_shared_no_detail (tests.unit.test_workspace.WorkspaceTests.test_shared_no_detail)",
+          "status": "ok"
+        },
+        {
+          "test": "test_shared_no_mutation (tests.unit.test_workspace.WorkspaceTests.test_shared_no_mutation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_shared_revoke (tests.unit.test_workspace.WorkspaceTests.test_shared_revoke)",
+          "status": "ok"
+        },
+        {
+          "test": "test_summary_projection (tests.unit.test_workspace.WorkspaceTests.test_summary_projection)",
+          "status": "ok"
+        },
+        {
+          "test": "test_target_scope (tests.unit.test_workspace.WorkspaceTests.test_target_scope)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_attestation (tests.unit.test_workspace.WorkspaceTests.test_transfer_attestation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_concurrent (tests.unit.test_workspace.WorkspaceTests.test_transfer_concurrent)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_expiry (tests.unit.test_workspace.WorkspaceTests.test_transfer_expiry)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_hash_mismatch (tests.unit.test_workspace.WorkspaceTests.test_transfer_hash_mismatch)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_idempotency (tests.unit.test_workspace.WorkspaceTests.test_transfer_idempotency)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_no_attestation (tests.unit.test_workspace.WorkspaceTests.test_transfer_no_attestation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_publication (tests.unit.test_workspace.WorkspaceTests.test_transfer_publication)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_rollback (tests.unit.test_workspace.WorkspaceTests.test_transfer_rollback)",
+          "status": "ok"
+        },
+        {
+          "test": "test_transfer_stale_context (tests.unit.test_workspace.WorkspaceTests.test_transfer_stale_context)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unauthenticated (tests.unit.test_workspace.WorkspaceTests.test_unauthenticated)",
+          "status": "ok"
+        }
+      ]
+    }
+  },
+  "http": {
+    "sqlite": {
+      "status": "PASS_HTTP_G4C",
+      "checks": [
+        "static_assets_and_security_headers",
+        "session_guard",
+        "aba_and_http_409",
+        "check_metadata_and_freshness",
+        "guidance_and_verified_outcome",
+        "controlled_export_and_shared_summary",
+        "publication_and_search",
+        "prepared_escalation_resume_and_invalidation"
+      ],
+      "checks_passed": 8,
+      "backend": "sqlite-test",
+      "synthetic_only": true
+    },
+    "postgres": {
+      "status": "PASS_HTTP_G4C",
+      "checks": [
+        "static_assets_and_security_headers",
+        "session_guard",
+        "aba_and_http_409",
+        "check_metadata_and_freshness",
+        "guidance_and_verified_outcome",
+        "controlled_export_and_shared_summary",
+        "publication_and_search",
+        "prepared_escalation_resume_and_invalidation"
+      ],
+      "checks_passed": 8,
+      "backend": "postgres-test",
+      "synthetic_only": true
+    }
+  },
+  "browser": {
+    "sqlite": {
+      "status": "PASS_BROWSER_G4C",
+      "checks": [
+        "login_wall",
+        "dashboard_directory",
+        "explicit_context_and_observation",
+        "business_first_technical_disclosure",
+        "nominal_authorized_source",
+        "critical_layout_reflow",
+        "server_unavailable_fail_closed",
+        "unsaved_context_disables_evaluation",
+        "context_mutation_blocks",
+        "real_http_409_stale_decision",
+        "explicit_check_result",
+        "aba_reconfirmation_new_decision",
+        "unproven_outcome_refused",
+        "verified_outcome",
+        "controlled_export",
+        "prepared_escalation_resume",
+        "blocked_manual_transfer",
+        "escalation_not_resolution",
+        "lexical_library",
+        "shared_read_only",
+        "separate_governance_roles",
+        "published_replacement_visible",
+        "dashboard_live_counts",
+        "mobile_width_keyboard_smoke",
+        "no_external_browser_requests_or_js_errors"
+      ],
+      "checks_passed": 25,
+      "synthetic_only": true,
+      "backend": "sqlite-test",
+      "transport": "HTTP loopback",
+      "external_requests": 0,
+      "js_errors": []
+    },
+    "postgres": {
+      "status": "PASS_BROWSER_G4C",
+      "checks": [
+        "login_wall",
+        "dashboard_directory",
+        "explicit_context_and_observation",
+        "business_first_technical_disclosure",
+        "nominal_authorized_source",
+        "critical_layout_reflow",
+        "server_unavailable_fail_closed",
+        "unsaved_context_disables_evaluation",
+        "context_mutation_blocks",
+        "real_http_409_stale_decision",
+        "explicit_check_result",
+        "aba_reconfirmation_new_decision",
+        "unproven_outcome_refused",
+        "verified_outcome",
+        "controlled_export",
+        "prepared_escalation_resume",
+        "blocked_manual_transfer",
+        "escalation_not_resolution",
+        "lexical_library",
+        "shared_read_only",
+        "separate_governance_roles",
+        "published_replacement_visible",
+        "dashboard_live_counts",
+        "mobile_width_keyboard_smoke",
+        "no_external_browser_requests_or_js_errors"
+      ],
+      "checks_passed": 25,
+      "synthetic_only": true,
+      "backend": "postgres-test",
+      "transport": "HTTP loopback",
+      "external_requests": 0,
+      "js_errors": []
+    }
+  },
+  "errors": [],
+  "synthetic_only": true,
+  "deferred": [
+    "Frontend natif retenu pour le d\u00e9monstrateur; d\u00e9cision d\u2019architecture industrielle \u00e0 revoir",
+    "Revue manuelle zoom r\u00e9el, contraste, focus et navigation clavier compl\u00e8te; UX-T02 extraction IA et UX-T07 pannes IA \u00e0 valider en G5",
+    "G5\u2013G7"
+  ]
+}

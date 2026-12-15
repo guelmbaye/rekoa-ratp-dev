@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BROWSER_G9B_LIVE_HTTP_FIXTURE",
+  "checks": [
+    "two_independent_http_sessions",
+    "both_existing_cases_opened_without_429",
+    "qualification_started_over_http",
+    "invalid_identifier_blocked_client_side",
+    "valid_identifier_created_and_opened",
+    "other_visitor_cannot_see_created_case",
+    "reset_switch_and_open_escalator",
+    "other_visitor_unaffected",
+    "mobile_width",
+    "logout_isolated",
+    "no_js_errors_external_requests_or_http_errors"
+  ],
+  "transport": "PLAYWRIGHT_UVICORN_LOOPBACK_HTTP",
+  "fixture_only": true,
+  "real_model_inference_executed": false,
+  "industrial_validation": false,
+  "http_errors": []
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "hypothesis_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "COMPATIBLE",
+        "EXCLUDED",
+        "UNDETERMINED",
+        "CONFLICT"
+      ]
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rule_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "SourceRef.json"
+      }
+    },
+    "missing_codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "exclusion_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "hypothesis_id",
+    "status",
+    "evidence_ids",
+    "rule_refs",
+    "missing_codes",
+    "exclusion_reasons"
+  ],
+  "additionalProperties": false
+}

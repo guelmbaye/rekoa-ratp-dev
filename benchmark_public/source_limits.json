@@ -1,0 +1,17 @@
+{
+  "classification": "PUBLIC_FACTS_ATTRIBUTED_PARAPHRASES",
+  "raw_operator_tickets": 0,
+  "approved_operator_procedures": 0,
+  "raw_data_rows_downloaded": 0,
+  "dataset_metadata_only": [
+    "PUB-MTA-DELAY"
+  ],
+  "independence": "SELF_REVIEWED_EXPLORATORY",
+  "reserved_T01_T24_unchanged": true,
+  "notes": [
+    "Public reports are not operating instructions.",
+    "Secondary press claims remain attributed, not verified maintenance outcomes.",
+    "Public-document citations refer to local paraphrase passages, not verbatim originals.",
+    "The MTA raw endpoint was inaccessible via the browsing tool; no records are fabricated."
+  ]
+}

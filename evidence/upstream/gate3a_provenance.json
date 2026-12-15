@@ -1,0 +1,10 @@
+{
+  "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+  "transcript_sha256": "10f775d02dff856c795ad53b2e0cc4d929c8d204c088fe79c3631d3382cc08a5",
+  "report_sha256": "e952a59a25fff08adb2d073eca44181c2a381da7afc5c4e2820ccd9ab447c877",
+  "parent_zip_sha256": "d386641be63ad9fdfc06bc3886286389ddc43adf4739509e7917edb398f3e7f1",
+  "changed_parent_files": [
+    "apps/api/main.py",
+    "tools/manage_g3.py"
+  ]
+}

@@ -1,0 +1,69 @@
+"""Actual HTTP browser acceptance, disposable SQLite fixture; no external network."""
+import argparse,json,os,socket,sys,tempfile,threading,time
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
+from tools.serve_pcm import make_demo
+from apps.api.pcm import create_pcm_app
+import uvicorn
+from playwright.sync_api import sync_playwright,expect
+
+def run(out,browser_path=None):
+    out.mkdir(parents=True,exist_ok=True);checks=[];requests=[];errors=[]
+    def passed(name): checks.append(name);print('PASS',name,flush=True)
+    with tempfile.TemporaryDirectory(prefix='rekoa-g4a-') as tmp:
+        service,tokens=make_demo(Path(tmp)/'demo.db');app=create_pcm_app(service)
+        sock=socket.socket();sock.bind(('127.0.0.1',0));port=sock.getsockname()[1];base=f'http://127.0.0.1:{port}'
+        server=uvicorn.Server(uvicorn.Config(app,log_level='error',access_log=False));thread=threading.Thread(target=lambda:server.run(sockets=[sock]),daemon=True);thread.start()
+        try:
+            for _ in range(100):
+                if server.started:break
+                time.sleep(.05)
+            assert server.started,'HTTP server unavailable'
+            with sync_playwright() as p:
+                kwargs={'headless':True,'args':['--no-proxy-server']};
+                if browser_path:kwargs['executable_path']=browser_path
+                browser=p.chromium.launch(**kwargs);ctx=browser.new_context(viewport={'width':1366,'height':768},accept_downloads=True)
+                page=ctx.new_page();page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));ctx.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base+'/') else route.abort());page.goto(base);expect(page.locator('#login')).to_be_visible();passed('login_wall')
+                def login(name):
+                    page.locator('#token').fill(tokens[name]);page.get_by_role('button',name='Ouvrir la session').click();expect(page.locator('#notice')).to_have_text('Session ouverte.');expect(page.locator('#identity')).to_contain_text(name)
+                def click(id):
+                    page.locator('#'+id).click();expect(page.locator('#app')).not_to_have_attribute('aria-busy','true',timeout=10000)
+                def create(iid):
+                    page.locator('#iid').fill(iid);page.locator('#report').fill('Signalement documentaire fictif — DEMO');page.get_by_role('button',name='Créer le dossier').click();expect(page.locator('#caseid')).to_have_text(iid);expect(page.locator('#begin')).to_be_visible();click('begin');expect(page.locator('#confirmcontext')).to_be_visible()
+                def context(asset,scope):
+                    page.locator('#asset').select_option(asset);page.locator('#scope').select_option(scope);click('confirmcontext')
+                def observe(code,val='true'):
+                    page.locator('#obscode').select_option(code);page.locator('#obsval').select_option(val);click('propose');b=page.get_by_role('button',name='Confirmer '+code,exact=True);expect(b).to_have_count(1);b.click();expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');expect(page.locator('#evidence')).to_contain_text('CONFIRMED')
+                def evaluation(issue):
+                    with page.expect_response(lambda r:'/evaluate' in r.url and r.request.method=='POST') as res:click('evaluate')
+                    r=res.value;assert r.status==200;rj=r.json();assert rj['issue']==issue,rj;expect(page.locator('#decision')).to_contain_text(issue);return rj
+                login('AGENT-A');create('INC-DEMO-ABA');context('DEMO-A','A');observe('C1');observe('C2');a=evaluation('APPLICABLE');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Desktop overflow in applicable decision';page.screenshot(path=str(out/'01_applicable.png'),full_page=True);passed('nominal_authorized_source')
+                context('DEMO-B','B');assert not page.locator('#accept').count();b=evaluation('ESCALATE');passed('context_mutation_blocks')
+                context('DEMO-A','A');ar=evaluation('ESCALATE');assert len({a['decision_id'],b['decision_id'],ar['decision_id']})==3
+                # Browser's actual HTTP request reproduces a stale client, without offering such a button in UI.
+                r=ctx.request.post(base+'/incidents/INC-DEMO-ABA/accept',headers={'Authorization':'Bearer '+tokens['AGENT-A'],'Idempotency-Key':'STALE-ABA-1'},data={'expected_revision':ar['revision'],'decision_id':a['decision_id']});assert r.status==409 and r.json()['code']=='STALE_DECISION',r.text();passed('real_http_409_stale_decision')
+                observe('C1');d=evaluation('NEED_EVIDENCE');assert d['next_check_id']=='CHK-01';expect(page.locator('#sources')).to_contain_text('CHK-01');page.screenshot(path=str(out/'02_next_check.png'),full_page=True);click('check');d2=evaluation('APPLICABLE');assert d2['decision_id']!=a['decision_id'];passed('aba_reconfirmation_new_decision')
+                click('accept');click('startguide');click('step');click('requestverification');click('verify');expect(page.locator('#notice')).to_contain_text('OUTCOME_NOT_VERIFIED');passed('unproven_outcome_refused');expect(page.locator('#outcome')).to_be_visible();click('outcome');click('verify');expect(page.locator('#summary')).to_contain_text('RESOLVED_VERIFIED');page.screenshot(path=str(out/'03_verified.png'),full_page=True);passed('verified_outcome')
+                service.grant('INC-DEMO-ABA','AGENT-A','EXPORT');with_download=page.expect_download();
+                with with_download as dl:click('export')
+                data=json.loads(Path(dl.value.path()).read_text());from packages.contracts.validation import canonical_digest;assert canonical_digest(data['data'])==data['sha256'];passed('controlled_export')
+                create('INC-DEMO-BLOCK');context('DEMO-A','A');observe('C1');observe('C2','false');evaluation('BLOCKED');click('prepare');click('preview');expect(page.locator('#decision')).to_contain_text('non transmise');page.screenshot(path=str(out/'04_escalation.png'),full_page=True);click('transfer');expect(page.locator('#summary')).to_contain_text('ESCALATED');expect(page.locator('#notice')).to_contain_text('Aucune livraison réelle');passed('blocked_manual_transfer')
+                click('navdocs');expect(page.locator('#documents')).to_contain_text('DEMO-P01-v2');expect(page.locator('#documents')).not_to_contain_text('DEMO-P01-v1');page.locator('#query').fill('CHK-01');page.get_by_role('button',name='Rechercher').click();expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');expect(page.locator('#documents')).to_contain_text('CHK-01');passed('lexical_library')
+                service.grant('INC-DEMO-ABA','LECTEUR-A','SUMMARY');page.locator('#logout').click();login('LECTEUR-A');page.get_by_role('button',name='INC-DEMO-ABA · RESOLVED_VERIFIED').click();expect(page.locator('#context')).to_contain_text('lecture seule');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');assert not page.locator('#evaluate').count();assert not page.locator('#export').count();passed('shared_read_only')
+                page.locator('#logout').click();login('AUTHOR-A');click('navgov');page.get_by_role('button',name='submit',exact=True).click();expect(page.locator('#versions')).to_contain_text('DEMO-P01-v3 · IN_REVIEW');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');page.locator('#logout').click();login('APPROVER-A');click('navgov');page.get_by_role('button',name='approve',exact=True).click();expect(page.locator('#versions')).to_contain_text('DEMO-P01-v3 · APPROVED');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');page.locator('#logout').click();login('PUBLISHER-A');click('navgov');page.get_by_role('button',name='publish',exact=True).click();expect(page.locator('#versions')).to_contain_text('DEMO-P01-v3 · PUBLISHED');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');passed('separate_governance_roles')
+                page.locator('#logout').click();login('AGENT-A');click('navdocs');expect(page.locator('#query')).to_have_value('');expect(page.locator('#documents')).to_contain_text('DEMO-P01-v3');expect(page.locator('#documents')).not_to_contain_text('DEMO-P01-v2')
+                page.locator('#query').fill('CHK-01');page.get_by_role('button',name='Rechercher').click();expect(page.locator('#documents')).to_contain_text('Aucun document publié');expect(page.locator('#documents')).not_to_contain_text('DEMO-P01-v2');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true')
+                page.locator('#query').fill('CHK-03');page.get_by_role('button',name='Rechercher').click();expect(page.locator('#documents')).to_contain_text('DEMO-P01-v3');expect(page.locator('#documents')).to_contain_text('CHK-03');expect(page.locator('#app')).not_to_have_attribute('aria-busy','true');passed('published_replacement_visible')
+                page.set_viewport_size({'width':390,'height':844});click('navdesk');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');page.keyboard.press('Tab');assert page.evaluate('document.activeElement !== document.body');page.screenshot(path=str(out/'05_mobile.png'),full_page=True);passed('mobile_width_keyboard_smoke')
+                assert all(x.startswith(base+'/') for x in requests),requests;assert not errors,errors;passed('no_external_browser_requests_or_js_errors');browser.close()
+        finally:
+            server.should_exit=True;thread.join(10);sock.close()
+    return {'status':'PASS_BROWSER_G4A','checks':checks,'checks_passed':len(checks),'synthetic_only':True,'backend':'sqlite-test','transport':'HTTP loopback','external_requests':0,'js_errors':errors}
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--browser',default=os.getenv('REKOA_CHROMIUM'));p.add_argument('--out',default='evidence/local/browser-g4a');a=p.parse_args();out=(ROOT/a.out).resolve();assert out.is_relative_to(ROOT/'evidence/local')
+    try:r=run(out,a.browser)
+    except Exception as e:
+        r={'status':'FAIL_BROWSER_G4A','error':str(e)};out.mkdir(parents=True,exist_ok=True);(out/'report.json').write_text(json.dumps(r,indent=2));raise
+    (out/'report.json').write_text(json.dumps(r,indent=2));print(json.dumps(r,indent=2))
+if __name__=='__main__':main()

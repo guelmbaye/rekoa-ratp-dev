@@ -1,0 +1,622 @@
+[
+  {
+    "case_id": "D01",
+    "purpose": "Nominal A",
+    "input": {
+      "incident_id": "INC-D01",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D01-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D01",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D01-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D01",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D01"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "nominal"
+  },
+  {
+    "case_id": "D02",
+    "purpose": "Nominal B",
+    "input": {
+      "incident_id": "INC-D02",
+      "revision": 1,
+      "asset_id": "DEMO-B",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D02-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D02",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D02-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C3",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D02",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "B",
+        "context_ref": "CTX-D02"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-B"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "nominal"
+  },
+  {
+    "case_id": "D03",
+    "purpose": "Alias ambigu",
+    "input": {
+      "incident_id": "INC-D03",
+      "revision": 1,
+      "asset_id": "UNKNOWN",
+      "confirmed_observations": [],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D03"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 0
+    },
+    "variant": "ambiguous_asset"
+  },
+  {
+    "case_id": "D04",
+    "purpose": "C2 inconnue",
+    "input": {
+      "incident_id": "INC-D04",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D04-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D04",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D04"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "missing_C2"
+  },
+  {
+    "case_id": "D05",
+    "purpose": "C2 fausse",
+    "input": {
+      "incident_id": "INC-D05",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D05-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D05",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D05-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": false,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D05",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D05"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "false_C2"
+  },
+  {
+    "case_id": "D06",
+    "purpose": "Rôle absent",
+    "input": {
+      "incident_id": "INC-D06",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D06-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D06",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D06-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D06",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D06"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "no_role"
+  },
+  {
+    "case_id": "D07",
+    "purpose": "C1 inconnue",
+    "input": {
+      "incident_id": "INC-D07",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D07"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "missing_check_guard"
+  },
+  {
+    "case_id": "D08",
+    "purpose": "C3 inconnue",
+    "input": {
+      "incident_id": "INC-D08",
+      "revision": 1,
+      "asset_id": "DEMO-B",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D08-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D08",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "B",
+        "context_ref": "CTX-D08"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-B"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "missing_C3"
+  },
+  {
+    "case_id": "D09",
+    "purpose": "Portée incompatible",
+    "input": {
+      "incident_id": "INC-D09",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D09-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D09",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D09-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D09",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "B",
+        "context_ref": "CTX-D09"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "scope_mismatch"
+  },
+  {
+    "case_id": "D10",
+    "purpose": "Rôle incompatible",
+    "input": {
+      "incident_id": "INC-D10",
+      "revision": 1,
+      "asset_id": "DEMO-B",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D10-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D10",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D10-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C3",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D10",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "B",
+        "context_ref": "CTX-D10"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "wrong_role"
+  },
+  {
+    "case_id": "D11",
+    "purpose": "Version retirée non utilisable",
+    "input": {
+      "incident_id": "INC-D11",
+      "revision": 1,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D11-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D11",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D11-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D11",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D11"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "withdrawn_candidate_present"
+  },
+  {
+    "case_id": "D12",
+    "purpose": "Contexte restauré, nouvelle révision",
+    "input": {
+      "incident_id": "INC-D12",
+      "revision": 3,
+      "asset_id": "DEMO-A",
+      "confirmed_observations": [
+        {
+          "evidence_id": "D12-E1",
+          "assertion_type": "CONFIRMED",
+          "code": "C1",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D12",
+          "actor_id": "DEMO-AGENT"
+        },
+        {
+          "evidence_id": "D12-E2",
+          "assertion_type": "CONFIRMED",
+          "code": "C2",
+          "value": true,
+          "unit": null,
+          "source_ref": {
+            "document_id": "DEMO-REPORT",
+            "version_id": "DEMO-REPORT-v1",
+            "section": "S1"
+          },
+          "observed_at": "2026-12-03T00:00:00Z",
+          "recorded_at": "2026-12-03T00:00:00Z",
+          "status": "ACTIVE",
+          "supersedes_id": null,
+          "context_ref": "CTX-D12",
+          "actor_id": "DEMO-AGENT"
+        }
+      ],
+      "context": {
+        "mode": "NORMAL",
+        "scope": "A",
+        "context_ref": "CTX-D12"
+      },
+      "actor_id": "DEMO-AGENT",
+      "role_snapshot": [
+        "R-A"
+      ],
+      "corpus_version": "DEMO-CORPUS-v1",
+      "policy_version": "DEMO-POLICY-v1",
+      "entitlement_revision": 1,
+      "asset_revision": 1
+    },
+    "variant": "restored_context"
+  }
+]

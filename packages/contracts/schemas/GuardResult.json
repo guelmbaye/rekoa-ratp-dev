@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "guard_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "truth_state": {
+      "enum": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN",
+        "CONFLICT"
+      ]
+    },
+    "reason_code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source_ref": {
+      "$ref": "SourceRef.json"
+    },
+    "evaluated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "guard_id",
+    "truth_state",
+    "reason_code",
+    "evidence_ids",
+    "source_ref",
+    "evaluated_at"
+  ],
+  "additionalProperties": false
+}

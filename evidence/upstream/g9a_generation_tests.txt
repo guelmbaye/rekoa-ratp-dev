@@ -1,0 +1,20 @@
+test_context_change_and_withdraw (tests.unit.test_equipment_g8g.Integration.test_context_change_and_withdraw) ... ok
+test_two_families_end_to_end (tests.unit.test_equipment_g8g.Integration.test_two_families_end_to_end) ... ok
+test_adaptive (tests.unit.test_equipment_g8g.Reason.test_adaptive) ... ok
+test_coexisting (tests.unit.test_equipment_g8g.Reason.test_coexisting) ... ok
+test_conflict (tests.unit.test_equipment_g8g.Reason.test_conflict) ... ok
+test_first (tests.unit.test_equipment_g8g.Reason.test_first) ... ok
+test_known_hazard_first (tests.unit.test_equipment_g8g.Reason.test_known_hazard_first) ... ok
+test_refs_and_no_authority (tests.unit.test_equipment_g8g.Reason.test_refs_and_no_authority) ... ok
+test_unknown_safety (tests.unit.test_equipment_g8g.Reason.test_unknown_safety) ... ok
+test_alert_after_documentary_closure (tests.unit.test_demo_g9a.Demo.test_alert_after_documentary_closure) ... ok
+test_assets (tests.unit.test_demo_g9a.Demo.test_assets) ... ok
+test_auth (tests.unit.test_demo_g9a.Demo.test_auth) ... ok
+test_isolation_and_unknown (tests.unit.test_demo_g9a.Demo.test_isolation_and_unknown) ... ok
+test_routes (tests.unit.test_demo_g9a.Demo.test_routes) ... ok
+test_stale_and_revocation (tests.unit.test_demo_g9a.Demo.test_stale_and_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 9.839s
+
+OK

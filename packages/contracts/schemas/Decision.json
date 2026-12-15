@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "decision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "incident_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "corpus_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entitlement_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "asset_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "issue": {
+      "enum": [
+        "APPLICABLE",
+        "NEED_EVIDENCE",
+        "BLOCKED",
+        "ESCALATE"
+      ]
+    },
+    "applicable_procedure_version": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "candidate_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "SourceRef.json"
+      }
+    },
+    "guard_results": {
+      "type": "array",
+      "items": {
+        "$ref": "GuardResult.json"
+      }
+    },
+    "next_check_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "SourceRef.json"
+      }
+    },
+    "evaluated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "input_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "valid_until": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "decision_id",
+    "incident_id",
+    "revision",
+    "corpus_version",
+    "policy_version",
+    "entitlement_revision",
+    "asset_revision",
+    "issue",
+    "applicable_procedure_version",
+    "candidate_refs",
+    "guard_results",
+    "next_check_id",
+    "reason_codes",
+    "source_refs",
+    "evaluated_at",
+    "input_digest",
+    "valid_until"
+  ],
+  "additionalProperties": false
+}

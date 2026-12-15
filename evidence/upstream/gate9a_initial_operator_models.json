@@ -1,0 +1,45 @@
+{
+  "release": "0.9.0",
+  "timestamp_utc": "2026-12-14T13:16:50.361370+00:00",
+  "status": "PASS_G9A_REAL_MODELS_SMOKE",
+  "synthetic_only": true,
+  "industrial_validation": false,
+  "os_isolation_verified": false,
+  "real_model_inference_executed": true,
+  "checks": {
+    "embedding": {
+      "status": "REAL_LOCAL_INFERENCE",
+      "hits": 1,
+      "elapsed_ms": 493,
+      "calls": 1
+    },
+    "llm": {
+      "model_status": "REAL_LOCAL_LLM",
+      "status": "PROPOSALS",
+      "proposals": [
+        {
+          "code": "C1",
+          "value": true
+        },
+        {
+          "code": "C2",
+          "value": false
+        }
+      ],
+      "elapsed_ms": 30782,
+      "persisted": false,
+      "requires_human_confirmation": true
+    },
+    "incident_unchanged": true
+  },
+  "models": {
+    "embedding": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "llm": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "a338b55dd21219a5f4da42bc11a9313d1a27d4cc"
+    }
+  }
+}

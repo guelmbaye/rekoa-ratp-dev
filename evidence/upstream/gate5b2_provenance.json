@@ -1,0 +1,5 @@
+{
+  "kind": "OPERATOR_REPORTED_NOT_RERUN",
+  "report_sha256": "928529df29e0b35f13f0bfcd31b84089eba15477542b849b8695f0bea748ba4e",
+  "source": "operator pasted Get-Content JSON; session logs excluded"
+}

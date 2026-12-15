@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS schema_version (version INTEGER PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS transaction_mutex (id INTEGER PRIMARY KEY CHECK(id=1));
+INSERT INTO transaction_mutex(id) VALUES (1) ON CONFLICT(id) DO NOTHING;
+CREATE TABLE IF NOT EXISTS accounts (actor_id TEXT PRIMARY KEY, roles TEXT NOT NULL, grants TEXT NOT NULL, revision INTEGER NOT NULL CHECK(revision>=1), active INTEGER NOT NULL CHECK(active IN (0,1)));
+CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY, actor_id TEXT NOT NULL REFERENCES accounts(actor_id), expires_at TEXT NOT NULL, revision INTEGER NOT NULL, revoked INTEGER NOT NULL DEFAULT 0 CHECK(revoked IN (0,1)));
+CREATE TABLE IF NOT EXISTS incidents (incident_id TEXT PRIMARY KEY, owner_id TEXT NOT NULL REFERENCES accounts(actor_id), revision INTEGER NOT NULL, snapshot TEXT NOT NULL, digest TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS incident_revisions (incident_id TEXT NOT NULL REFERENCES incidents(incident_id), revision INTEGER NOT NULL, snapshot TEXT NOT NULL, digest TEXT NOT NULL, PRIMARY KEY(incident_id,revision));
+CREATE TABLE IF NOT EXISTS audit_events (incident_id TEXT NOT NULL REFERENCES incidents(incident_id), revision INTEGER NOT NULL, event_json TEXT NOT NULL, digest TEXT NOT NULL, PRIMARY KEY(incident_id,revision));
+CREATE TABLE IF NOT EXISTS decisions (incident_id TEXT NOT NULL REFERENCES incidents(incident_id), decision_id TEXT NOT NULL, revision INTEGER NOT NULL, actor_id TEXT NOT NULL REFERENCES accounts(actor_id), decision_json TEXT NOT NULL, digest TEXT NOT NULL, PRIMARY KEY(incident_id,decision_id));
+CREATE TABLE IF NOT EXISTS idempotency_keys (actor_id TEXT NOT NULL REFERENCES accounts(actor_id), key_id TEXT NOT NULL, fingerprint TEXT NOT NULL, receipt TEXT NOT NULL, PRIMARY KEY(actor_id,key_id));
+INSERT INTO schema_version(version) VALUES (1) ON CONFLICT(version) DO NOTHING;

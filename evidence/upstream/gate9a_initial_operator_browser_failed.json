@@ -1,0 +1,7 @@
+{
+  "status": "FAIL_OR_BLOCKED_BROWSER_G9A",
+  "checks": [],
+  "error": "Locator expected to contain text 'Sécurité non établie'\nActual value: LAB-ESC-01Dossier de démonstrationÀ qualifierOuvrir le dossierEscalator indisponible — signalement techniqueSécuritéAucune alerte enregistrée visible — sécurité non établieÉtat opérationnelNon attesté \nCall log:\n  - Expect \"to_contain_text\" with timeout 5000ms\n  - waiting for locator(\"#homecases\")\n    9 × locator resolved to <div id=\"homecases\">…</div>\n      - unexpected value \"LAB-ESC-01Dossier de démonstrationÀ qualifierOuvrir le dossierEscalator indisponible — signalement techniqueSécuritéAucune alerte enregistrée visible — sécurité non établieÉtat opérationnelNon attesté\"\n",
+  "fixture_only": true,
+  "industrial_validation": false
+}

@@ -1,0 +1,184 @@
+{
+  "release": "0.9.3",
+  "validation_revision": "hotfix1",
+  "timestamp_utc": "2026-12-15T08:56:03.698996+00:00",
+  "status": "PASS_G9B3_REAL_MODELS_CONCURRENCY_SMOKE",
+  "synthetic_only": true,
+  "industrial_validation": false,
+  "real_model_inference_executed": true,
+  "checks": {
+    "errors": [],
+    "embedding": {
+      "status": "REAL_LOCAL_INFERENCE",
+      "hits": 1,
+      "elapsed_ms": 586,
+      "calls": 1
+    },
+    "observed_ai_busy": true,
+    "second_ai_request": {
+      "status": 429,
+      "code": "AI_BUSY_RETRY_OR_MANUAL",
+      "overlap_confirmed": true
+    },
+    "manual_during_inference": {
+      "changed": true,
+      "completed_while_busy": true,
+      "elapsed_ms": 659
+    },
+    "llm": {
+      "status": "PROPOSALS",
+      "reason": null,
+      "model_status": "REAL_LOCAL_LLM",
+      "proposals": [
+        {
+          "code": "C1",
+          "value": true
+        },
+        {
+          "code": "C2",
+          "value": false
+        }
+      ],
+      "persisted": false,
+      "requires_human_confirmation": true,
+      "elapsed_ms": 42466
+    },
+    "first_incident_unchanged": true,
+    "http_trace": {
+      "visitor_a": [
+        {
+          "method": "POST",
+          "path": "/demo/open",
+          "expected_status": 201,
+          "status": 201,
+          "code": null,
+          "elapsed_ms": 18402
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/begin",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 146
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/context",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 156
+        },
+        {
+          "method": "GET",
+          "path": "/incidents/LAB-AI-01",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 179
+        },
+        {
+          "method": "GET",
+          "path": "/ai/retrieval",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 586
+        },
+        {
+          "method": "POST",
+          "path": "/ai/incidents/LAB-AI-01/review-preview",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 42465
+        },
+        {
+          "method": "GET",
+          "path": "/incidents/LAB-AI-01",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 173
+        }
+      ],
+      "visitor_b": [
+        {
+          "method": "POST",
+          "path": "/demo/open",
+          "expected_status": 201,
+          "status": 201,
+          "code": null,
+          "elapsed_ms": 5976
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/begin",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 210
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/context",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 237
+        },
+        {
+          "method": "GET",
+          "path": "/incidents/LAB-AI-01",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 189
+        },
+        {
+          "method": "GET",
+          "path": "/ai/retrieval",
+          "expected_status": 429,
+          "status": 429,
+          "code": "AI_BUSY_RETRY_OR_MANUAL",
+          "elapsed_ms": 3
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/evidence",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 230
+        },
+        {
+          "method": "POST",
+          "path": "/incidents/LAB-AI-01/confirmations",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 280
+        },
+        {
+          "method": "GET",
+          "path": "/incidents/LAB-AI-01",
+          "expected_status": 200,
+          "status": 200,
+          "code": null,
+          "elapsed_ms": 149
+        }
+      ]
+    }
+  },
+  "models": {
+    "embedding": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "llm": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "a338b55dd21219a5f4da42bc11a9313d1a27d4cc"
+    }
+  }
+}

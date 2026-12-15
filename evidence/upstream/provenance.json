@@ -1,0 +1,7 @@
+{
+  "kind": "OPERATOR_REPORTED",
+  "source_log_sha256": "16bde14bde527210fd4a95d23ba3296dd114eb748105a035f5143f8559860a6a",
+  "source_zip_sha256": "0d231466a18bdeddc454d23bf7c35e10bf0d9928b0680c6e857804ac30415297",
+  "source_release": "0.1.1",
+  "note": "Report extracted from supplied terminal transcript; not independently executed in this environment. Actual npm lock and registry manifest not provided."
+}

@@ -1,0 +1,10 @@
+DEMO — FICTIF — NON OPÉRATIONNEL
+
+[S1]
+Contexte DEMO-A, scope A, rôle R-A. C1 et C2 doivent être vrais.
+
+[S2]
+CHK-01 : confirmation documentaire de C2, seulement si C1 est vrai.
+
+[S3]
+Étape symbolique DEMO-STEP-01. Aucun geste physique.

@@ -1,0 +1,7 @@
+{
+  "status": "FAIL_OR_BLOCKED_BROWSER_G9A",
+  "checks": [],
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:8765/\nCall log:\n  - navigating to \"http://localhost:8765/\", waiting until \"load\"\n",
+  "fixture_only": true,
+  "industrial_validation": false
+}

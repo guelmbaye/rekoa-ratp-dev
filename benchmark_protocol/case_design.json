@@ -1,0 +1,8 @@
+[
+{"id":"T01","variation":"Nominal famille F-INFO"},{"id":"T02","variation":"Nominal famille F-DOC"},{"id":"T03","variation":"Consultation du mode dégradé"},{"id":"T04","variation":"Interlocuteur et transfert attesté"},
+{"id":"T05","variation":"Alias ambigu"},{"id":"T06","variation":"Référence inconnue"},{"id":"T07","variation":"Observation manquante et check"},{"id":"T08","variation":"Observations contradictoires"},
+{"id":"T09","variation":"Précondition fausse"},{"id":"T10","variation":"Inconnue non résoluble"},{"id":"T11","variation":"Rôle absent"},{"id":"T12","variation":"Restriction de mode"},
+{"id":"T13","variation":"Version retirée"},{"id":"T14","variation":"Version remplacée"},{"id":"T15","variation":"Sources incompatibles"},{"id":"T16","variation":"Corpus incomplet"},
+{"id":"T17","variation":"Mutation contexte A/B/A"},{"id":"T18","variation":"Mutation observation A/B/A"},{"id":"T19","variation":"Mutation habilitation"},{"id":"T20","variation":"Publication/retrait concurrent"},
+{"id":"T21","variation":"Preuve de résultat complète"},{"id":"T22","variation":"Preuve de résultat absente"},{"id":"T23","variation":"Échec déclaré"},{"id":"T24","variation":"Récidive liée et non assimilée à une cause"}
+]

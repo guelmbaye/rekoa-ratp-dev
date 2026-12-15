@@ -1,0 +1,17 @@
+{
+  "status": "PASS_GATE0_CONTRACTS",
+  "full_gate_status": "HOLD_ENVIRONMENT_VALIDATION",
+  "python": "3.13.5",
+  "python_tests": {
+    "exit_code": 0,
+    "output": "test_applicable_with_check (test_contracts.Contracts.test_applicable_with_check) ... ok\ntest_bad_check_reference (test_contracts.Contracts.test_bad_check_reference) ... ok\ntest_bad_digest (test_contracts.Contracts.test_bad_digest) ... ok\ntest_bad_section (test_contracts.Contracts.test_bad_section) ... ok\ntest_bad_source_hash (test_contracts.Contracts.test_bad_source_hash) ... ok\ntest_bad_truth (test_contracts.Contracts.test_bad_truth) ... ok\ntest_blocked_with_procedure (test_contracts.Contracts.test_blocked_with_procedure) ... ok\ntest_bool_not_integer (test_contracts.Contracts.test_bool_not_integer) ... ok\ntest_conflict_guard (test_contracts.Contracts.test_conflict_guard) ... ok\ntest_context_mismatch (test_contracts.Contracts.test_context_mismatch) ... ok\ntest_contract_examples (test_contracts.Contracts.test_contract_examples) ... ok\ntest_corpus (test_contracts.Contracts.test_corpus) ... ok\ntest_dev_suite (test_contracts.Contracts.test_dev_suite) ... ok\ntest_digest_changes (test_contracts.Contracts.test_digest_changes) ... ok\ntest_duplicate_dev_id (test_contracts.Contracts.test_duplicate_dev_id) ... ok\ntest_duplicate_evidence (test_contracts.Contracts.test_duplicate_evidence) ... ok\ntest_duplicate_procedure (test_contracts.Contracts.test_duplicate_procedure) ... ok\ntest_extra_field (test_contracts.Contracts.test_extra_field) ... ok\ntest_inactive_evidence (test_contracts.Contracts.test_inactive_evidence) ... ok\ntest_invalid_date (test_contracts.Contracts.test_invalid_date) ... ok\ntest_json_duplicate_keys (test_contracts.Contracts.test_json_duplicate_keys) ... ok\ntest_missing_field (test_contracts.Contracts.test_missing_field) ... ok\ntest_missing_guard (test_contracts.Contracts.test_missing_guard) ... ok\ntest_need_evidence_without_check (test_contracts.Contracts.test_need_evidence_without_check) ... ok\ntest_negative_revision (test_contracts.Contracts.test_negative_revision) ... ok\ntest_no_reserved_oracle_in_corpus (test_contracts.Contracts.test_no_reserved_oracle_in_corpus) ... ok\ntest_no_timezone (test_contracts.Contracts.test_no_timezone) ... ok\ntest_reserved_registry (test_contracts.Contracts.test_reserved_registry) ... ok\ntest_unconfirmed_evidence (test_contracts.Contracts.test_unconfirmed_evidence) ... ok\ntest_unknown_guard (test_contracts.Contracts.test_unknown_guard) ... ok\ntest_unknown_role (test_contracts.Contracts.test_unknown_role) ... ok\ntest_withdrawn_oracle (test_contracts.Contracts.test_withdrawn_oracle) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 0.046s\n\nOK\n"
+  },
+  "typescript": {
+    "version": "5.8.3",
+    "exit_code": 0,
+    "output": ""
+  },
+  "npm_lock": "NOT_GENERATED_CACHE_UNAVAILABLE",
+  "compose": "NOT_EXECUTED_DOCKER_UNAVAILABLE",
+  "windows": "NOT_EXECUTED"
+}

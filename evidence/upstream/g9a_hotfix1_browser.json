@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BROWSER_G9A_ASGI_FIXTURE",
+  "checks": [
+    "dashboard_safety_distinct",
+    "integrated_question_single_surface",
+    "unknown_safety_visible",
+    "handoff_visible_without_authority",
+    "saved_alert_visible",
+    "case_three_statuses",
+    "enriched_packet_attributed_without_authority",
+    "controlled_local_export",
+    "explicit_manual_attestation",
+    "dashboard_alert_after_escalation",
+    "mobile_width",
+    "logout_cleanup",
+    "no_js_errors_or_external_requests"
+  ],
+  "fixture_only": true,
+  "transport": "PLAYWRIGHT_ASGI_INTERCEPT",
+  "industrial_validation": false
+}

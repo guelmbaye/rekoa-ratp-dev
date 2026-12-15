@@ -1,0 +1,473 @@
+{
+  "release": "0.6.8",
+  "gate": "5e4",
+  "status": "PASS_GATE5E4",
+  "full_gate_status": "HOLD_GATE5_OPERATIONAL_IMPORT_INDEPENDENT_EVALUATION_OS_ISOLATION",
+  "timestamp_utc": "2026-12-05T08:39:24.632366+00:00",
+  "package": {
+    "status": "PASS_PACKAGE",
+    "registered_files": 279,
+    "errors": []
+  },
+  "upstream": {
+    "status": "PASS_UPSTREAM_FILES",
+    "unchanged_files": 265,
+    "prior_status": "PASS_GATE5E3",
+    "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+    "prior_test_executions": 457,
+    "prior_http_checks": 22
+  },
+  "test_counts": {
+    "gate5e3_sqlite": 38,
+    "gate5e3_postgres": 38
+  },
+  "tests": {
+    "gate5e3_sqlite": {
+      "exit_code": 0,
+      "executed": 38,
+      "outcomes": [
+        {
+          "test": "test_cannot_upload_operational_fields (tests.unit.test_information.InformationTests.test_cannot_upload_operational_fields)",
+          "status": "ok"
+        },
+        {
+          "test": "test_concurrent_submit (tests.unit.test_information.InformationTests.test_concurrent_submit)",
+          "status": "ok"
+        },
+        {
+          "test": "test_corrupt_history_refused (tests.unit.test_information.InformationTests.test_corrupt_history_refused)",
+          "status": "ok"
+        },
+        {
+          "test": "test_corrupt_snapshot_refused (tests.unit.test_information.InformationTests.test_corrupt_snapshot_refused)",
+          "status": "ok"
+        },
+        {
+          "test": "test_draft_hidden (tests.unit.test_information.InformationTests.test_draft_hidden)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_sections (tests.unit.test_information.InformationTests.test_duplicate_sections)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_version (tests.unit.test_information.InformationTests.test_duplicate_version)",
+          "status": "ok"
+        },
+        {
+          "test": "test_empty_section (tests.unit.test_information.InformationTests.test_empty_section)",
+          "status": "ok"
+        },
+        {
+          "test": "test_exact_quote_and_role (tests.unit.test_information.InformationTests.test_exact_quote_and_role)",
+          "status": "ok"
+        },
+        {
+          "test": "test_history_attributed_and_restricted (tests.unit.test_information.InformationTests.test_history_attributed_and_restricted)",
+          "status": "ok"
+        },
+        {
+          "test": "test_html_like_text_literal (tests.unit.test_information.InformationTests.test_html_like_text_literal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_import_requires_auth (tests.unit.test_information.InformationTests.test_import_requires_auth)",
+          "status": "ok"
+        },
+        {
+          "test": "test_import_requires_author (tests.unit.test_information.InformationTests.test_import_requires_author)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_authentication (tests.unit.test_information.InformationTests.test_information_reference_authentication)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_before_and_after_withdrawal (tests.unit.test_information.InformationTests.test_information_reference_before_and_after_withdrawal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_context_validation (tests.unit.test_information.InformationTests.test_information_reference_context_validation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_no_ranker (tests.unit.test_information.InformationTests.test_information_reference_no_ranker)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_stale_snapshot (tests.unit.test_information.InformationTests.test_information_reference_stale_snapshot)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_controls (tests.unit.test_information.InformationTests.test_invalid_controls)",
+          "status": "ok"
+        },
+        {
+          "test": "test_namespace (tests.unit.test_information.InformationTests.test_namespace)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_self_approval_even_after_role_change (tests.unit.test_information.InformationTests.test_no_self_approval_even_after_role_change)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_traversal (tests.unit.test_information.InformationTests.test_no_traversal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_unreferenced_prefix (tests.unit.test_information.InformationTests.test_no_unreferenced_prefix)",
+          "status": "ok"
+        },
+        {
+          "test": "test_only_next_version (tests.unit.test_information.InformationTests.test_only_next_version)",
+          "status": "ok"
+        },
+        {
+          "test": "test_operational_corpus_unchanged (tests.unit.test_information.InformationTests.test_operational_corpus_unchanged)",
+          "status": "ok"
+        },
+        {
+          "test": "test_operational_reference_still_delegates (tests.unit.test_information.InformationTests.test_operational_reference_still_delegates)",
+          "status": "ok"
+        },
+        {
+          "test": "test_oversize (tests.unit.test_information.InformationTests.test_oversize)",
+          "status": "ok"
+        },
+        {
+          "test": "test_persistence (tests.unit.test_information.InformationTests.test_persistence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publish_requires_lifecycle (tests.unit.test_information.InformationTests.test_publish_requires_lifecycle)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publisher_independent (tests.unit.test_information.InformationTests.test_publisher_independent)",
+          "status": "ok"
+        },
+        {
+          "test": "test_replacement_atomic (tests.unit.test_information.InformationTests.test_replacement_atomic)",
+          "status": "ok"
+        },
+        {
+          "test": "test_requires_synthetic_only (tests.unit.test_information.InformationTests.test_requires_synthetic_only)",
+          "status": "ok"
+        },
+        {
+          "test": "test_revocation (tests.unit.test_information.InformationTests.test_revocation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_role_scope (tests.unit.test_information.InformationTests.test_role_scope)",
+          "status": "ok"
+        },
+        {
+          "test": "test_rollback_replacement (tests.unit.test_information.InformationTests.test_rollback_replacement)",
+          "status": "ok"
+        },
+        {
+          "test": "test_stale_revision (tests.unit.test_information.InformationTests.test_stale_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown_reference_abstains (tests.unit.test_information.InformationTests.test_unknown_reference_abstains)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdraw_hides (tests.unit.test_information.InformationTests.test_withdraw_hides)",
+          "status": "ok"
+        }
+      ]
+    },
+    "gate5e3_postgres": {
+      "exit_code": 0,
+      "executed": 38,
+      "outcomes": [
+        {
+          "test": "test_cannot_upload_operational_fields (tests.unit.test_information.InformationTests.test_cannot_upload_operational_fields)",
+          "status": "ok"
+        },
+        {
+          "test": "test_concurrent_submit (tests.unit.test_information.InformationTests.test_concurrent_submit)",
+          "status": "ok"
+        },
+        {
+          "test": "test_corrupt_history_refused (tests.unit.test_information.InformationTests.test_corrupt_history_refused)",
+          "status": "ok"
+        },
+        {
+          "test": "test_corrupt_snapshot_refused (tests.unit.test_information.InformationTests.test_corrupt_snapshot_refused)",
+          "status": "ok"
+        },
+        {
+          "test": "test_draft_hidden (tests.unit.test_information.InformationTests.test_draft_hidden)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_sections (tests.unit.test_information.InformationTests.test_duplicate_sections)",
+          "status": "ok"
+        },
+        {
+          "test": "test_duplicate_version (tests.unit.test_information.InformationTests.test_duplicate_version)",
+          "status": "ok"
+        },
+        {
+          "test": "test_empty_section (tests.unit.test_information.InformationTests.test_empty_section)",
+          "status": "ok"
+        },
+        {
+          "test": "test_exact_quote_and_role (tests.unit.test_information.InformationTests.test_exact_quote_and_role)",
+          "status": "ok"
+        },
+        {
+          "test": "test_history_attributed_and_restricted (tests.unit.test_information.InformationTests.test_history_attributed_and_restricted)",
+          "status": "ok"
+        },
+        {
+          "test": "test_html_like_text_literal (tests.unit.test_information.InformationTests.test_html_like_text_literal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_import_requires_auth (tests.unit.test_information.InformationTests.test_import_requires_auth)",
+          "status": "ok"
+        },
+        {
+          "test": "test_import_requires_author (tests.unit.test_information.InformationTests.test_import_requires_author)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_authentication (tests.unit.test_information.InformationTests.test_information_reference_authentication)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_before_and_after_withdrawal (tests.unit.test_information.InformationTests.test_information_reference_before_and_after_withdrawal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_context_validation (tests.unit.test_information.InformationTests.test_information_reference_context_validation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_no_ranker (tests.unit.test_information.InformationTests.test_information_reference_no_ranker)",
+          "status": "ok"
+        },
+        {
+          "test": "test_information_reference_stale_snapshot (tests.unit.test_information.InformationTests.test_information_reference_stale_snapshot)",
+          "status": "ok"
+        },
+        {
+          "test": "test_invalid_controls (tests.unit.test_information.InformationTests.test_invalid_controls)",
+          "status": "ok"
+        },
+        {
+          "test": "test_namespace (tests.unit.test_information.InformationTests.test_namespace)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_self_approval_even_after_role_change (tests.unit.test_information.InformationTests.test_no_self_approval_even_after_role_change)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_traversal (tests.unit.test_information.InformationTests.test_no_traversal)",
+          "status": "ok"
+        },
+        {
+          "test": "test_no_unreferenced_prefix (tests.unit.test_information.InformationTests.test_no_unreferenced_prefix)",
+          "status": "ok"
+        },
+        {
+          "test": "test_only_next_version (tests.unit.test_information.InformationTests.test_only_next_version)",
+          "status": "ok"
+        },
+        {
+          "test": "test_operational_corpus_unchanged (tests.unit.test_information.InformationTests.test_operational_corpus_unchanged)",
+          "status": "ok"
+        },
+        {
+          "test": "test_operational_reference_still_delegates (tests.unit.test_information.InformationTests.test_operational_reference_still_delegates)",
+          "status": "ok"
+        },
+        {
+          "test": "test_oversize (tests.unit.test_information.InformationTests.test_oversize)",
+          "status": "ok"
+        },
+        {
+          "test": "test_persistence (tests.unit.test_information.InformationTests.test_persistence)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publish_requires_lifecycle (tests.unit.test_information.InformationTests.test_publish_requires_lifecycle)",
+          "status": "ok"
+        },
+        {
+          "test": "test_publisher_independent (tests.unit.test_information.InformationTests.test_publisher_independent)",
+          "status": "ok"
+        },
+        {
+          "test": "test_replacement_atomic (tests.unit.test_information.InformationTests.test_replacement_atomic)",
+          "status": "ok"
+        },
+        {
+          "test": "test_requires_synthetic_only (tests.unit.test_information.InformationTests.test_requires_synthetic_only)",
+          "status": "ok"
+        },
+        {
+          "test": "test_revocation (tests.unit.test_information.InformationTests.test_revocation)",
+          "status": "ok"
+        },
+        {
+          "test": "test_role_scope (tests.unit.test_information.InformationTests.test_role_scope)",
+          "status": "ok"
+        },
+        {
+          "test": "test_rollback_replacement (tests.unit.test_information.InformationTests.test_rollback_replacement)",
+          "status": "ok"
+        },
+        {
+          "test": "test_stale_revision (tests.unit.test_information.InformationTests.test_stale_revision)",
+          "status": "ok"
+        },
+        {
+          "test": "test_unknown_reference_abstains (tests.unit.test_information.InformationTests.test_unknown_reference_abstains)",
+          "status": "ok"
+        },
+        {
+          "test": "test_withdraw_hides (tests.unit.test_information.InformationTests.test_withdraw_hides)",
+          "status": "ok"
+        }
+      ]
+    }
+  },
+  "http": {
+    "sqlite": {
+      "status": "PASS_HTTP_G5E3",
+      "checks_passed": 11,
+      "checks": [
+        "authenticated_author_only",
+        "bounded_information_contract",
+        "draft_hidden",
+        "independent_publication",
+        "authorized_exact_citation",
+        "unknown_exact_reference_abstains",
+        "attributed_restricted_history",
+        "atomic_replacement",
+        "withdrawal_immediate",
+        "operational_corpus_unchanged",
+        "namespace_boundary_and_operational_reference"
+      ],
+      "backend": "sqlite-test",
+      "synthetic_only": true,
+      "no_model_required": true
+    },
+    "postgres": {
+      "status": "PASS_HTTP_G5E3",
+      "checks_passed": 11,
+      "checks": [
+        "authenticated_author_only",
+        "bounded_information_contract",
+        "draft_hidden",
+        "independent_publication",
+        "authorized_exact_citation",
+        "unknown_exact_reference_abstains",
+        "attributed_restricted_history",
+        "atomic_replacement",
+        "withdrawal_immediate",
+        "operational_corpus_unchanged",
+        "namespace_boundary_and_operational_reference"
+      ],
+      "backend": "postgres-test",
+      "synthetic_only": true,
+      "no_model_required": true
+    }
+  },
+  "asgi": {
+    "sqlite": {
+      "status": "PASS_ASGI_G5E4",
+      "checks": [
+        "seed_lifecycle",
+        "release_assets",
+        "authorization",
+        "seed_citations",
+        "full_document",
+        "namespace_boundary",
+        "attributed_history",
+        "operational_unchanged"
+      ],
+      "checks_passed": 8,
+      "backend": "sqlite-test",
+      "synthetic_only": true
+    },
+    "postgres": {
+      "status": "PASS_ASGI_G5E4",
+      "checks": [
+        "seed_lifecycle",
+        "release_assets",
+        "authorization",
+        "seed_citations",
+        "full_document",
+        "namespace_boundary",
+        "attributed_history",
+        "operational_unchanged"
+      ],
+      "checks_passed": 8,
+      "backend": "postgres-test",
+      "synthetic_only": true
+    }
+  },
+  "browser": {
+    "sqlite": {
+      "status": "PASS_BROWSER_G5E4",
+      "checks": [
+        "central_review",
+        "published_information",
+        "full_document",
+        "namespace_boundary",
+        "operational_reference",
+        "import_draft",
+        "unpublished_hidden",
+        "independent_publication",
+        "published_visible",
+        "withdrawal",
+        "reflow",
+        "session_cleanup",
+        "no_external_requests_or_js_errors"
+      ],
+      "checks_passed": 13,
+      "backend": "sqlite-test",
+      "external_requests": 0,
+      "js_errors": [],
+      "synthetic_only": true,
+      "no_model_required": true
+    },
+    "postgres": {
+      "status": "PASS_BROWSER_G5E4",
+      "checks": [
+        "central_review",
+        "published_information",
+        "full_document",
+        "namespace_boundary",
+        "operational_reference",
+        "import_draft",
+        "unpublished_hidden",
+        "independent_publication",
+        "published_visible",
+        "withdrawal",
+        "reflow",
+        "session_cleanup",
+        "no_external_requests_or_js_errors"
+      ],
+      "checks_passed": 13,
+      "backend": "postgres-test",
+      "external_requests": 0,
+      "js_errors": [],
+      "synthetic_only": true,
+      "no_model_required": true
+    }
+  },
+  "operator_image_id": "sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f",
+  "real_llm": "UPSTREAM_REPORTED_NOT_RERUN",
+  "gate4_manual_ux": "HOLD",
+  "synthetic_only": true,
+  "errors": []
+}

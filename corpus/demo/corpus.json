@@ -1,0 +1,324 @@
+{
+  "synthetic": true,
+  "corpus_version": "DEMO-CORPUS-v1",
+  "policy_version": "DEMO-POLICY-v1",
+  "assets": [
+    {
+      "asset_id": "DEMO-A",
+      "family": "F-INFO",
+      "aliases": [
+        "DEMO",
+        "AFF-A"
+      ],
+      "revision": 1
+    },
+    {
+      "asset_id": "DEMO-B",
+      "family": "F-DOC",
+      "aliases": [
+        "DEMO",
+        "AFF-B"
+      ],
+      "revision": 1
+    }
+  ],
+  "roles": [
+    "R-A",
+    "R-B"
+  ],
+  "procedures": [
+    {
+      "procedure_id": "DEMO-P01",
+      "version_id": "DEMO-P01-v1",
+      "source_ref": {
+        "document_id": "DEMO-P01",
+        "version_id": "DEMO-P01-v1",
+        "section": "S1"
+      },
+      "content_digest": "21df35d2926d24fc6b37340620112e5833b1b6fb180106b65f36e5a1da15f524",
+      "status": "WITHDRAWN",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": "2026-02-01T00:00:00Z",
+      "supersedes": null,
+      "asset_ids": [
+        "DEMO-A"
+      ],
+      "allowed_roles": [
+        "R-A"
+      ],
+      "allowed_scope": [
+        "A"
+      ],
+      "predicates": [
+        {
+          "code": "C1",
+          "required_truth": "TRUE"
+        },
+        {
+          "code": "C2",
+          "required_truth": "TRUE"
+        }
+      ],
+      "check_ids": [],
+      "outcome_criteria_id": "DEMO-OUT01-v1"
+    },
+    {
+      "procedure_id": "DEMO-P01",
+      "version_id": "DEMO-P01-v2",
+      "source_ref": {
+        "document_id": "DEMO-P01",
+        "version_id": "DEMO-P01-v2",
+        "section": "S1"
+      },
+      "content_digest": "92f3372d7f3dc8231b9c5fd404665a0669b63543172bc30e3b47e846f9c5809b",
+      "status": "PUBLISHED",
+      "valid_from": "2026-02-01T00:00:00Z",
+      "valid_to": null,
+      "supersedes": "DEMO-P01-v1",
+      "asset_ids": [
+        "DEMO-A"
+      ],
+      "allowed_roles": [
+        "R-A"
+      ],
+      "allowed_scope": [
+        "A"
+      ],
+      "predicates": [
+        {
+          "code": "C1",
+          "required_truth": "TRUE"
+        },
+        {
+          "code": "C2",
+          "required_truth": "TRUE"
+        }
+      ],
+      "check_ids": [
+        "CHK-01"
+      ],
+      "outcome_criteria_id": "DEMO-OUT01-v1"
+    },
+    {
+      "procedure_id": "DEMO-P02",
+      "version_id": "DEMO-P02-v1",
+      "source_ref": {
+        "document_id": "DEMO-P02",
+        "version_id": "DEMO-P02-v1",
+        "section": "S1"
+      },
+      "content_digest": "6a69a7d7bf870e6b109f56bf126d40724243fb2d6a36b8cacbf26768ce46a5f6",
+      "status": "PUBLISHED",
+      "valid_from": "2026-02-01T00:00:00Z",
+      "valid_to": null,
+      "supersedes": null,
+      "asset_ids": [
+        "DEMO-B"
+      ],
+      "allowed_roles": [
+        "R-B"
+      ],
+      "allowed_scope": [
+        "B"
+      ],
+      "predicates": [
+        {
+          "code": "C1",
+          "required_truth": "TRUE"
+        },
+        {
+          "code": "C3",
+          "required_truth": "TRUE"
+        }
+      ],
+      "check_ids": [
+        "CHK-02"
+      ],
+      "outcome_criteria_id": "DEMO-OUT01-v1"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "CHK-01",
+      "procedure_version_id": "DEMO-P01-v2",
+      "source_ref": {
+        "document_id": "DEMO-P01",
+        "version_id": "DEMO-P01-v2",
+        "section": "S2"
+      },
+      "required_predicates": [
+        {
+          "code": "C1",
+          "required_truth": "TRUE"
+        }
+      ],
+      "allowed_roles": [
+        "R-A"
+      ],
+      "allowed_scope": [
+        "A"
+      ],
+      "expected_observation_codes": [
+        "C2"
+      ],
+      "outcome_mapping": {
+        "TRUE": "REASSESS_TRUE",
+        "FALSE": "REASSESS_FALSE",
+        "UNKNOWN": "REASSESS_UNKNOWN",
+        "CONFLICT": "REASSESS_CONFLICT"
+      },
+      "effort_rank": 1,
+      "order_constraints": []
+    },
+    {
+      "check_id": "CHK-02",
+      "procedure_version_id": "DEMO-P02-v1",
+      "source_ref": {
+        "document_id": "DEMO-P02",
+        "version_id": "DEMO-P02-v1",
+        "section": "S2"
+      },
+      "required_predicates": [
+        {
+          "code": "C1",
+          "required_truth": "TRUE"
+        }
+      ],
+      "allowed_roles": [
+        "R-B"
+      ],
+      "allowed_scope": [
+        "B"
+      ],
+      "expected_observation_codes": [
+        "C3"
+      ],
+      "outcome_mapping": {
+        "TRUE": "REASSESS_TRUE",
+        "FALSE": "REASSESS_FALSE",
+        "UNKNOWN": "REASSESS_UNKNOWN",
+        "CONFLICT": "REASSESS_CONFLICT"
+      },
+      "effort_rank": 1,
+      "order_constraints": []
+    }
+  ],
+  "degraded_modes": [
+    {
+      "mode_id": "DEMO-M01",
+      "source_ref": {
+        "document_id": "DEMO-M01",
+        "version_id": "DEMO-M01-v1",
+        "section": "S1"
+      },
+      "restrictions": [
+        "M1",
+        "M2"
+      ],
+      "allowed_roles": [
+        "R-A"
+      ]
+    }
+  ],
+  "outcome_criteria": [
+    {
+      "criteria_id": "DEMO-OUT01-v1",
+      "source_ref": {
+        "document_id": "DEMO-OUT01",
+        "version_id": "DEMO-OUT01-v1",
+        "section": "S1"
+      },
+      "required_codes": [
+        "V1"
+      ]
+    }
+  ],
+  "directory": [
+    {
+      "role": "R-A",
+      "contact": "r-a@example.invalid",
+      "source_ref": {
+        "document_id": "DEMO-DIR",
+        "version_id": "DEMO-DIR-v1",
+        "section": "S1"
+      }
+    },
+    {
+      "role": "R-B",
+      "contact": "r-b@example.invalid",
+      "source_ref": {
+        "document_id": "DEMO-DIR",
+        "version_id": "DEMO-DIR-v1",
+        "section": "S1"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "document_id": "DEMO-P01",
+      "version_id": "DEMO-P01-v1",
+      "path": "corpus/demo/sources/DEMO-P01-v1.txt",
+      "sha256": "21df35d2926d24fc6b37340620112e5833b1b6fb180106b65f36e5a1da15f524",
+      "sections": [
+        "S1"
+      ]
+    },
+    {
+      "document_id": "DEMO-P01",
+      "version_id": "DEMO-P01-v2",
+      "path": "corpus/demo/sources/DEMO-P01-v2.txt",
+      "sha256": "92f3372d7f3dc8231b9c5fd404665a0669b63543172bc30e3b47e846f9c5809b",
+      "sections": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "document_id": "DEMO-P02",
+      "version_id": "DEMO-P02-v1",
+      "path": "corpus/demo/sources/DEMO-P02-v1.txt",
+      "sha256": "6a69a7d7bf870e6b109f56bf126d40724243fb2d6a36b8cacbf26768ce46a5f6",
+      "sections": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "document_id": "DEMO-M01",
+      "version_id": "DEMO-M01-v1",
+      "path": "corpus/demo/sources/DEMO-M01-v1.txt",
+      "sha256": "c8765c4ec2a0afade39e8af49e28743c0c7e9f222090382c1c4594823c77aaf8",
+      "sections": [
+        "S1"
+      ]
+    },
+    {
+      "document_id": "DEMO-OUT01",
+      "version_id": "DEMO-OUT01-v1",
+      "path": "corpus/demo/sources/DEMO-OUT01-v1.txt",
+      "sha256": "0b3b48f36953e6d0478c2085925ed2268d26703fe8c8638a65f2490e8e9631ea",
+      "sections": [
+        "S1"
+      ]
+    },
+    {
+      "document_id": "DEMO-DIR",
+      "version_id": "DEMO-DIR-v1",
+      "path": "corpus/demo/sources/DEMO-DIR-v1.txt",
+      "sha256": "ec6c5bf109cdf15000992a386916d2358bfcbff07a21e74b3f6996502ac805d3",
+      "sections": [
+        "S1"
+      ]
+    },
+    {
+      "document_id": "DEMO-REPORT",
+      "version_id": "DEMO-REPORT-v1",
+      "path": "corpus/demo/sources/DEMO-REPORT-v1.txt",
+      "sha256": "7903ca139febcf7d54bf31bc6e89d2e59b5a7fd6193b327e075ba948248473f8",
+      "sections": [
+        "S1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Install only after adapting paths and confirming permissions. Rehearsal default.
+[Unit]
+Description=REKOA G9c controlled demo (synthetic only)
+After=network.target
+[Service]
+Type=simple
+User=rekoa
+Group=rekoa
+WorkingDirectory=/opt/rekoa/releases/0.9.4
+RuntimeDirectory=rekoa-demo
+RuntimeDirectoryMode=0700
+RuntimeDirectoryPreserve=no
+UMask=0077
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=HF_HUB_OFFLINE=1
+Environment=TRANSFORMERS_OFFLINE=1
+Environment=HF_HUB_DISABLE_TELEMETRY=1
+Environment=TOKENIZERS_PARALLELISM=false
+Environment=HOME=/run/rekoa-demo
+Environment=TMPDIR=/run/rekoa-demo
+Environment=HF_HOME=/run/rekoa-demo/hf
+Environment=REKOA_DEMO_PROFILE=rehearsal
+ExecStartPre=/usr/bin/rm -f /run/rekoa-demo/session.json
+ExecStart=/opt/rekoa/venv/bin/python tools/release_g9c.py --profile ${REKOA_DEMO_PROFILE} --access open --outage-csv /opt/rekoa/data/mta-october.csv --require-october-export --model-dir /opt/rekoa/models/minilm --llm-dir /opt/rekoa/models/qwen --port 8765 --threads 2 --session-file /run/rekoa-demo/session.json
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+ReadWritePaths=/run/rekoa-demo
+IPAddressDeny=any
+IPAddressAllow=localhost
+TasksMax=128
+TimeoutStopSec=250
+Restart=no
+[Install]
+WantedBy=multi-user.target

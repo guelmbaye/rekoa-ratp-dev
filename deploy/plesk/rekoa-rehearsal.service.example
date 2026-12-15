@@ -1,0 +1,29 @@
+# PRIVATE rehearsal only: no Plesk proxy until isolation/security acceptance.
+[Unit]
+Description=REKOA G9a private rehearsal (synthetic data)
+After=network.target
+
+[Service]
+Type=simple
+User=rekoa
+Group=rekoa
+WorkingDirectory=/opt/rekoa/releases/0.9.0
+RuntimeDirectory=rekoa-rehearsal
+RuntimeDirectoryMode=0700
+UMask=0077
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=HF_HUB_OFFLINE=1
+Environment=TRANSFORMERS_OFFLINE=1
+ExecStart=/opt/rekoa/venv/bin/python tools/release_g9a.py --model-dir /opt/rekoa/models/minilm --llm-dir /opt/rekoa/models/qwen --port 8765 --threads 2 --session-file /run/rekoa-rehearsal/session.json
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/rekoa/releases/0.9.0/evidence/local /run/rekoa-rehearsal
+# Allow loopback only, subject to actual OS support and verification.
+IPAddressDeny=any
+IPAddressAllow=localhost
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

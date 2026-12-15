@@ -1,0 +1,17 @@
+{
+  "status": "PASS_BROWSER_G8G_ASGI_FIXTURE",
+  "checks": [
+    "integrated_question_single_surface",
+    "unknown_safety_visible",
+    "handoff_visible_without_authority",
+    "saved_alert_visible",
+    "enriched_packet_attributed_without_authority",
+    "controlled_local_export",
+    "explicit_manual_attestation",
+    "logout_cleanup",
+    "no_js_errors_or_external_requests"
+  ],
+  "fixture_only": true,
+  "transport": "PLAYWRIGHT_ASGI_INTERCEPT",
+  "industrial_validation": false
+}

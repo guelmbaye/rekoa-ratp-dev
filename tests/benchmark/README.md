@@ -1,0 +1,2 @@
+# Protocole réservé
+D01–D12 sont des fixtures visibles, non indépendantes. T01–T24 sont uniquement des identifiants et familles. Ne pas créer les réponses réservées dans le dépôt candidat. Un évaluateur séparé devra construire et geler les entrées et verdicts, enregistrer les empreintes avant G6, puis exécuter les quatre approches sur les mêmes tâches. Trois passages pour les composants non déterministes, primaire inclus. Le corpus RAG est exclusivement corpus/demo/sources, jamais tests/benchmark. Les résultats de développement ne sont pas un benchmark.

@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS incident_access (incident_id TEXT NOT NULL REFERENCES incidents(incident_id), actor_id TEXT NOT NULL REFERENCES accounts(actor_id), permission TEXT NOT NULL CHECK(permission IN ('SUMMARY','EXPORT')), active INTEGER NOT NULL CHECK(active IN (0,1)), entitlement_revision INTEGER NOT NULL, PRIMARY KEY(incident_id,actor_id,permission));
+CREATE TABLE IF NOT EXISTS workspace_audit (sequence INTEGER PRIMARY KEY, event_json TEXT NOT NULL, digest TEXT NOT NULL);

@@ -1,0 +1,33 @@
+{
+  "status": "EXPLORATORY_REVIEW_OF_OPERATOR_PASTE",
+  "independence_verified": false,
+  "original_report_header_missing": true,
+  "source_paste_sha256": "e4308fda52458ec5b16a3ed43b3107a6f44f07f8db09ac7563b947eb9546ed3e",
+  "restored_packet_integrity_verified": true,
+  "recomputed_score_matches": true,
+  "review_rows": 25,
+  "result": {
+    "RAG": {
+      "correct_positive": 1,
+      "correct_negative_abstentions": 0,
+      "exact_total": 1,
+      "total": 24,
+      "negative_answers": 0
+    },
+    "EXTRACT": {
+      "correct_positive": 14,
+      "correct_negative_abstentions": 0,
+      "exact_total": 14,
+      "total": 24,
+      "negative_answers": 6
+    }
+  },
+  "raw_negative_rag_assertions": 6,
+  "extract_top1_selections": 24,
+  "reviewer": "ChatGPT assisted review, not independent",
+  "limitations": [
+    "Original report header not supplied; no claim about full report hash.",
+    "RAG P16 identifies the requested source despite truncated quotation.",
+    "P15 correct report identity but wrong supporting passage."
+  ]
+}

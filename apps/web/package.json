@@ -1,0 +1,14 @@
+{
+  "name": "rekoa-web-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": "22.16.0 || 24.22.1"
+  }
+}

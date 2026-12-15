@@ -1,0 +1,27 @@
+{
+  "release": "0.9.3",
+  "status": "FAIL_G9B3_REAL_MODELS",
+  "synthetic_only": true,
+  "industrial_validation": false,
+  "real_model_inference_executed": false,
+  "checks": {
+    "embedding": {
+      "status": "REAL_LOCAL_INFERENCE",
+      "hits": 1,
+      "elapsed_ms": 648,
+      "calls": 1
+    },
+    "observed_ai_busy": true
+  },
+  "models": {
+    "embedding": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "llm": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "a338b55dd21219a5f4da42bc11a9313d1a27d4cc"
+    }
+  },
+  "error_type": "AssertionError"
+}

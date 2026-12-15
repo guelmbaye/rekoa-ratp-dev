@@ -1,0 +1,15 @@
+{
+  "status": "PASS_BROWSER_G9B_ASGI_FIXTURE",
+  "checks": [
+    "two_independent_invitation_sessions",
+    "a_created_case",
+    "b_cannot_see_a_case",
+    "reset_and_switch_scenario",
+    "other_visitor_unaffected",
+    "mobile_width",
+    "logout_cleanup",
+    "no_js_errors_or_external_requests"
+  ],
+  "fixture_only": true,
+  "industrial_validation": false
+}

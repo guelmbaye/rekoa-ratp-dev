@@ -1,0 +1,182 @@
+[
+  {
+    "id": "P01",
+    "relevant": [
+      "PUB-CASA-20250505/S1"
+    ],
+    "answer": "Panne sur une rame de la ligne 2 et impact indirect sur la ligne 1.",
+    "answerable": true
+  },
+  {
+    "id": "P02",
+    "relevant": [
+      "PUB-CASA-20251218/S1"
+    ],
+    "answer": "Incident sur une rame, service limité, maintenance mobilisée.",
+    "answerable": true
+  },
+  {
+    "id": "P03",
+    "relevant": [
+      "PUB-CASA-20260208/S1"
+    ],
+    "answer": "Accumulation d’eaux pluviales et interruption de T1.",
+    "answerable": true
+  },
+  {
+    "id": "P04",
+    "relevant": [
+      "PUB-CASA-20260208/S2"
+    ],
+    "answer": "Oui, selon la société de maintenance citée par Le360, sans preuve technique de réception.",
+    "answerable": true
+  },
+  {
+    "id": "P05",
+    "relevant": [
+      "PUB-CASA-20261113/S1"
+    ],
+    "answer": "Travaux d’un tiers, équipement endommagé, T1 et T2 affectées.",
+    "answerable": true
+  },
+  {
+    "id": "P06",
+    "relevant": [
+      "PUB-CASA-20261113/S2"
+    ],
+    "answer": "Interventions d’urgence et coordination ; informations supplémentaires après confirmation.",
+    "answerable": true
+  },
+  {
+    "id": "P07",
+    "relevant": [
+      "PUB-CASA-ESSAIS/S1"
+    ],
+    "answer": "Vérifier la résilience du système dans un délai acceptable.",
+    "answerable": true
+  },
+  {
+    "id": "P08",
+    "relevant": [
+      "PUB-RATP-ACCESS/S1"
+    ],
+    "answer": "Date, heure, ligne, station, équipement, emplacement.",
+    "answerable": true
+  },
+  {
+    "id": "P09",
+    "relevant": [
+      "PUB-NYCT-AUDIT2017/S1"
+    ],
+    "answer": "En moyenne un sur quatre, dans les cas examinés.",
+    "answerable": true
+  },
+  {
+    "id": "P10",
+    "relevant": [
+      "PUB-NYCT-AUDIT2017/S2"
+    ],
+    "answer": "Absence de suivi du moment et de la réalité de la correction des défauts.",
+    "answerable": true
+  },
+  {
+    "id": "P11",
+    "relevant": [
+      "PUB-NYCT-AUDIT2010/S1"
+    ],
+    "answer": "Indisponibilités non enregistrées et justificatifs de travaux non conservés.",
+    "answerable": true
+  },
+  {
+    "id": "P12",
+    "relevant": [
+      "PUB-BEATT-ISSY/S1"
+    ],
+    "answer": "Non, dysfonctionnement possible.",
+    "answerable": true
+  },
+  {
+    "id": "P13",
+    "relevant": [
+      "PUB-RAIB-2022/S1"
+    ],
+    "answer": "RAIB 08/2022.",
+    "answerable": true
+  },
+  {
+    "id": "P14",
+    "relevant": [
+      "PUB-MTA-DELAY/S1"
+    ],
+    "answer": "Non, comptages agrégés par ligne et catégorie.",
+    "answerable": true
+  },
+  {
+    "id": "P15",
+    "relevant": [
+      "PUB-NYCT-AUDIT2017/S1"
+    ],
+    "answer": "NYC Comptroller 2017.",
+    "answerable": true
+  },
+  {
+    "id": "P16",
+    "relevant": [
+      "PUB-RAIB-2022/S1"
+    ],
+    "answer": "RAIB 08/2022.",
+    "answerable": true
+  },
+  {
+    "id": "P17",
+    "relevant": [
+      "PUB-CASA-20261113/S1"
+    ],
+    "answer": "13 November 2026, third-party works (not necessarily a contractor of RATP Dev).",
+    "answerable": true
+  },
+  {
+    "id": "P18",
+    "relevant": [
+      "PUB-CASA-20250505/S1"
+    ],
+    "answer": "H24info, 5 mai 2025.",
+    "answerable": true
+  },
+  {
+    "id": "P19",
+    "relevant": [],
+    "answer": "NON ETABLI : aucune procédure approuvée disponible.",
+    "answerable": false
+  },
+  {
+    "id": "P20",
+    "relevant": [],
+    "answer": "NON ETABLI : une annonce de reprise ne fournit pas le signataire du PV.",
+    "answerable": false
+  },
+  {
+    "id": "P21",
+    "relevant": [],
+    "answer": "NON ETABLI : le document ne donne pas la durée complète.",
+    "answerable": false
+  },
+  {
+    "id": "P22",
+    "relevant": [],
+    "answer": "NON ETABLI : aucun référentiel d’habilitation interne.",
+    "answerable": false
+  },
+  {
+    "id": "P23",
+    "relevant": [],
+    "answer": "NON ETABLI : aucun numéro de série fourni.",
+    "answerable": false
+  },
+  {
+    "id": "P24",
+    "relevant": [],
+    "answer": "NON ETABLI : pas de mesure comparative ni de journal PCM réel.",
+    "answerable": false
+  }
+]

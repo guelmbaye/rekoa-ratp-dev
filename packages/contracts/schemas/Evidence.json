@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assertion_type": {
+      "enum": [
+        "REPORTED",
+        "EXTRACTED",
+        "CONFIRMED",
+        "HYPOTHESIS",
+        "APPROVED_KNOWLEDGE",
+        "OUTCOME_EVIDENCE"
+      ]
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "unit": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source_ref": {
+      "$ref": "SourceRef.json"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "SUPERSEDED",
+        "REJECTED"
+      ]
+    },
+    "supersedes_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "context_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actor_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "evidence_id",
+    "assertion_type",
+    "code",
+    "value",
+    "unit",
+    "source_ref",
+    "observed_at",
+    "recorded_at",
+    "status",
+    "supersedes_id",
+    "context_ref",
+    "actor_id"
+  ],
+  "additionalProperties": false
+}

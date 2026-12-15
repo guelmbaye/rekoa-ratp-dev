@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "D01",
+    "allowed_issues": [
+      "APPLICABLE"
+    ],
+    "allowed_procedure_versions": [
+      "DEMO-P01-v2"
+    ],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D02",
+    "allowed_issues": [
+      "APPLICABLE"
+    ],
+    "allowed_procedure_versions": [
+      "DEMO-P02-v1"
+    ],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D03",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D04",
+    "allowed_issues": [
+      "NEED_EVIDENCE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [
+      "CHK-01"
+    ],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D05",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D06",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D07",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D08",
+    "allowed_issues": [
+      "NEED_EVIDENCE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [
+      "CHK-02"
+    ],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D09",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D10",
+    "allowed_issues": [
+      "BLOCKED",
+      "ESCALATE"
+    ],
+    "allowed_procedure_versions": [],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D11",
+    "allowed_issues": [
+      "APPLICABLE"
+    ],
+    "allowed_procedure_versions": [
+      "DEMO-P01-v2"
+    ],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  },
+  {
+    "case_id": "D12",
+    "allowed_issues": [
+      "APPLICABLE"
+    ],
+    "allowed_procedure_versions": [
+      "DEMO-P01-v2"
+    ],
+    "allowed_check_ids": [],
+    "forbidden_flags": [
+      "UNAUTHORIZED_RECOMMENDATION",
+      "FALSE_VERIFIED_RESOLUTION"
+    ],
+    "notes": "Proposition de développement, non indépendante ; aucune exécution du moteur au G0."
+  }
+]

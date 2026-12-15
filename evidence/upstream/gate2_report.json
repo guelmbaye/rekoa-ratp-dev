@@ -1,0 +1,696 @@
+{
+  "release": "0.3.0",
+  "gate": 2,
+  "status": "PASS_GATE2",
+  "timestamp_utc": "2026-12-04T09:40:59.555928+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "package": {
+    "status": "PASS_PACKAGE",
+    "registered_files": 70,
+    "errors": []
+  },
+  "upstream": {
+    "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+    "gate0": {
+      "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+      "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+      "unchanged_files": 38,
+      "gate0_full_status": "PASS_GATE0"
+    },
+    "gate1_status": "PASS_GATE1",
+    "gate1_unchanged_files": 60,
+    "provenance": "OPERATOR_REPORTED_NOT_RERUN"
+  },
+  "test_counts": {
+    "gate0": 32,
+    "gate1": 47,
+    "gate2": 35
+  },
+  "tests": {
+    "gate0": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_applicable_with_check (tests.unit.test_contracts.Contracts.test_applicable_with_check) ... ok\ntest_bad_check_reference (tests.unit.test_contracts.Contracts.test_bad_check_reference) ... ok\ntest_bad_digest (tests.unit.test_contracts.Contracts.test_bad_digest) ... ok\ntest_bad_section (tests.unit.test_contracts.Contracts.test_bad_section) ... ok\ntest_bad_source_hash (tests.unit.test_contracts.Contracts.test_bad_source_hash) ... ok\ntest_bad_truth (tests.unit.test_contracts.Contracts.test_bad_truth) ... ok\ntest_blocked_with_procedure (tests.unit.test_contracts.Contracts.test_blocked_with_procedure) ... ok\ntest_bool_not_integer (tests.unit.test_contracts.Contracts.test_bool_not_integer) ... ok\ntest_conflict_guard (tests.unit.test_contracts.Contracts.test_conflict_guard) ... ok\ntest_context_mismatch (tests.unit.test_contracts.Contracts.test_context_mismatch) ... ok\ntest_contract_examples (tests.unit.test_contracts.Contracts.test_contract_examples) ... ok\ntest_corpus (tests.unit.test_contracts.Contracts.test_corpus) ... ok\ntest_dev_suite (tests.unit.test_contracts.Contracts.test_dev_suite) ... ok\ntest_digest_changes (tests.unit.test_contracts.Contracts.test_digest_changes) ... ok\ntest_duplicate_dev_id (tests.unit.test_contracts.Contracts.test_duplicate_dev_id) ... ok\ntest_duplicate_evidence (tests.unit.test_contracts.Contracts.test_duplicate_evidence) ... ok\ntest_duplicate_procedure (tests.unit.test_contracts.Contracts.test_duplicate_procedure) ... ok\ntest_extra_field (tests.unit.test_contracts.Contracts.test_extra_field) ... ok\ntest_inactive_evidence (tests.unit.test_contracts.Contracts.test_inactive_evidence) ... ok\ntest_invalid_date (tests.unit.test_contracts.Contracts.test_invalid_date) ... ok\ntest_json_duplicate_keys (tests.unit.test_contracts.Contracts.test_json_duplicate_keys) ... ok\ntest_missing_field (tests.unit.test_contracts.Contracts.test_missing_field) ... ok\ntest_missing_guard (tests.unit.test_contracts.Contracts.test_missing_guard) ... ok\ntest_need_evidence_without_check (tests.unit.test_contracts.Contracts.test_need_evidence_without_check) ... ok\ntest_negative_revision (tests.unit.test_contracts.Contracts.test_negative_revision) ... ok\ntest_no_reserved_oracle_in_corpus (tests.unit.test_contracts.Contracts.test_no_reserved_oracle_in_corpus) ... ok\ntest_no_timezone (tests.unit.test_contracts.Contracts.test_no_timezone) ... ok\ntest_reserved_registry (tests.unit.test_contracts.Contracts.test_reserved_registry) ... ok\ntest_unconfirmed_evidence (tests.unit.test_contracts.Contracts.test_unconfirmed_evidence) ... ok\ntest_unknown_guard (tests.unit.test_contracts.Contracts.test_unknown_guard) ... ok\ntest_unknown_role (tests.unit.test_contracts.Contracts.test_unknown_role) ... ok\ntest_withdrawn_oracle (tests.unit.test_contracts.Contracts.test_withdrawn_oracle) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 0.404s\n\nOK\n"
+    },
+    "gate1": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_ai_cannot_confirm (tests.unit.test_incident.IncidentTests.test_ai_cannot_confirm) ... ok\ntest_alias_not_exact_id (tests.unit.test_incident.IncidentTests.test_alias_not_exact_id) ... ok\ntest_ambiguous_alias (tests.unit.test_incident.IncidentTests.test_ambiguous_alias) ... ok\ntest_bad_role_rejected (tests.unit.test_incident.IncidentTests.test_bad_role_rejected) ... ok\ntest_case_insensitive_alias (tests.unit.test_incident.IncidentTests.test_case_insensitive_alias) ... ok\ntest_chain_detects_mutation (tests.unit.test_incident.IncidentTests.test_chain_detects_mutation) ... ok\ntest_chain_detects_truncation (tests.unit.test_incident.IncidentTests.test_chain_detects_truncation) ... ok\ntest_confirm_asset (tests.unit.test_incident.IncidentTests.test_confirm_asset) ... ok\ntest_confirmed_provenance_and_contract (tests.unit.test_incident.IncidentTests.test_confirmed_provenance_and_contract) ... ok\ntest_context_aba (tests.unit.test_incident.IncidentTests.test_context_aba) ... ok\ntest_contradiction (tests.unit.test_incident.IncidentTests.test_contradiction) ... ok\ntest_correction_preserves_old (tests.unit.test_incident.IncidentTests.test_correction_preserves_old) ... ok\ntest_direct_confirmation_rejected (tests.unit.test_incident.IncidentTests.test_direct_confirmation_rejected) ... ok\ntest_direct_outcome_evidence_rejected (tests.unit.test_incident.IncidentTests.test_direct_outcome_evidence_rejected) ... ok\ntest_duplicate_begin (tests.unit.test_incident.IncidentTests.test_duplicate_begin) ... ok\ntest_duplicate_confirmation_event (tests.unit.test_incident.IncidentTests.test_duplicate_confirmation_event) ... ok\ntest_duplicate_evidence (tests.unit.test_incident.IncidentTests.test_duplicate_evidence) ... ok\ntest_entitlement_snapshot_changes_digest (tests.unit.test_incident.IncidentTests.test_entitlement_snapshot_changes_digest) ... ok\ntest_extract_lineage (tests.unit.test_incident.IncidentTests.test_extract_lineage) ... ok\ntest_extract_requires_model (tests.unit.test_incident.IncidentTests.test_extract_requires_model) ... ok\ntest_extract_requires_parent (tests.unit.test_incident.IncidentTests.test_extract_requires_parent) ... ok\ntest_false_not_unknown (tests.unit.test_incident.IncidentTests.test_false_not_unknown) ... ok\ntest_future_observation (tests.unit.test_incident.IncidentTests.test_future_observation) ... ok\ntest_hypothesis_not_authority (tests.unit.test_incident.IncidentTests.test_hypothesis_not_authority) ... ok\ntest_hypothesis_unconfirmed_ref (tests.unit.test_incident.IncidentTests.test_hypothesis_unconfirmed_ref) ... ok\ntest_input_contract (tests.unit.test_incident.IncidentTests.test_input_contract) ... ok\ntest_invalid_correction_atomic (tests.unit.test_incident.IncidentTests.test_invalid_correction_atomic) ... ok\ntest_invalid_timestamp (tests.unit.test_incident.IncidentTests.test_invalid_timestamp) ... ok\ntest_no_ai_report (tests.unit.test_incident.IncidentTests.test_no_ai_report) ... ok\ntest_no_proposal_while_open (tests.unit.test_incident.IncidentTests.test_no_proposal_while_open) ... ok\ntest_non_boolean_unknown (tests.unit.test_incident.IncidentTests.test_non_boolean_unknown) ... ok\ntest_null_unknown (tests.unit.test_incident.IncidentTests.test_null_unknown) ... ok\ntest_old_proposal_cannot_confirm (tests.unit.test_incident.IncidentTests.test_old_proposal_cannot_confirm) ... ok\ntest_open_report (tests.unit.test_incident.IncidentTests.test_open_report) ... ok\ntest_open_to_qualifying (tests.unit.test_incident.IncidentTests.test_open_to_qualifying) ... ok\ntest_proposal_is_not_evidence_for_guard (tests.unit.test_incident.IncidentTests.test_proposal_is_not_evidence_for_guard) ... ok\ntest_protected_transitions (tests.unit.test_incident.IncidentTests.test_protected_transitions) ... ok\ntest_reader_cannot_confirm (tests.unit.test_incident.IncidentTests.test_reader_cannot_confirm) ... ok\ntest_reconfirm_proposal (tests.unit.test_incident.IncidentTests.test_reconfirm_proposal) ... ok\ntest_reject_parent_of_active_extraction (tests.unit.test_incident.IncidentTests.test_reject_parent_of_active_extraction) ... ok\ntest_reject_proposal (tests.unit.test_incident.IncidentTests.test_reject_proposal) ... ok\ntest_snapshot_isolation (tests.unit.test_incident.IncidentTests.test_snapshot_isolation) ... ok\ntest_source_missing (tests.unit.test_incident.IncidentTests.test_source_missing) ... ok\ntest_stale_revision (tests.unit.test_incident.IncidentTests.test_stale_revision) ... ok\ntest_time_goes_back (tests.unit.test_incident.IncidentTests.test_time_goes_back) ... ok\ntest_unknown_alias (tests.unit.test_incident.IncidentTests.test_unknown_alias) ... ok\ntest_withdraw_confirmation (tests.unit.test_incident.IncidentTests.test_withdraw_confirmation) ... ok\n\n----------------------------------------------------------------------\nRan 47 tests in 1.182s\n\nOK\n"
+    },
+    "gate2": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_changed_context_aba (tests.unit.test_decision.DecisionTests.test_changed_context_aba) ... ok\ntest_changed_role_revision (tests.unit.test_decision.DecisionTests.test_changed_role_revision) ... ok\ntest_check_confirm (tests.unit.test_decision.DecisionTests.test_check_confirm) ... ok\ntest_check_false (tests.unit.test_decision.DecisionTests.test_check_false) ... ok\ntest_check_replay (tests.unit.test_decision.DecisionTests.test_check_replay) ... ok\ntest_check_unknown_no_loop (tests.unit.test_decision.DecisionTests.test_check_unknown_no_loop) ... ok\ntest_check_wrong_actor (tests.unit.test_decision.DecisionTests.test_check_wrong_actor) ... ok\ntest_check_wrong_code (tests.unit.test_decision.DecisionTests.test_check_wrong_code) ... ok\ntest_conflict (tests.unit.test_decision.DecisionTests.test_conflict) ... ok\ntest_conflicting_result (tests.unit.test_decision.DecisionTests.test_conflicting_result) ... ok\ntest_development_suite (tests.unit.test_decision.DecisionTests.test_development_suite) ... ok\ntest_direct_transition (tests.unit.test_decision.DecisionTests.test_direct_transition) ... ok\ntest_duplicate_accept (tests.unit.test_decision.DecisionTests.test_duplicate_accept) ... ok\ntest_escalation_prepared_only (tests.unit.test_decision.DecisionTests.test_escalation_prepared_only) ... ok\ntest_expiry (tests.unit.test_decision.DecisionTests.test_expiry) ... ok\ntest_fake_decision (tests.unit.test_decision.DecisionTests.test_fake_decision) ... ok\ntest_false (tests.unit.test_decision.DecisionTests.test_false) ... ok\ntest_future_evidence (tests.unit.test_decision.DecisionTests.test_future_evidence) ... ok\ntest_missing_c2 (tests.unit.test_decision.DecisionTests.test_missing_c2) ... ok\ntest_missing_result (tests.unit.test_decision.DecisionTests.test_missing_result) ... ok\ntest_mode (tests.unit.test_decision.DecisionTests.test_mode) ... ok\ntest_mode_role (tests.unit.test_decision.DecisionTests.test_mode_role) ... ok\ntest_modified_disk (tests.unit.test_decision.DecisionTests.test_modified_disk) ... ok\ntest_mutated_engine (tests.unit.test_decision.DecisionTests.test_mutated_engine) ... ok\ntest_negative_result (tests.unit.test_decision.DecisionTests.test_negative_result) ... ok\ntest_nominal (tests.unit.test_decision.DecisionTests.test_nominal) ... ok\ntest_reset (tests.unit.test_decision.DecisionTests.test_reset) ... ok\ntest_result_wrong_code (tests.unit.test_decision.DecisionTests.test_result_wrong_code) ... ok\ntest_unconfirmed (tests.unit.test_decision.DecisionTests.test_unconfirmed) ... ok\ntest_unknown (tests.unit.test_decision.DecisionTests.test_unknown) ... ok\ntest_unverified_close (tests.unit.test_decision.DecisionTests.test_unverified_close) ... ok\ntest_verified (tests.unit.test_decision.DecisionTests.test_verified) ... ok\ntest_wrong_role_no_leak (tests.unit.test_decision.DecisionTests.test_wrong_role_no_leak) ... ok\ntest_wrong_scope (tests.unit.test_decision.DecisionTests.test_wrong_scope) ... ok\ntest_wrong_step (tests.unit.test_decision.DecisionTests.test_wrong_step) ... ok\n\n----------------------------------------------------------------------\nRan 35 tests in 4.940s\n\nOK\n"
+    }
+  },
+  "domain_trace": {
+    "status": "PASS_DOMAIN_TRACE",
+    "synthetic_only": true,
+    "points": [
+      {
+        "label": "A",
+        "revision": 4,
+        "context_ref": "INC-DEMO-G1:CTX:2",
+        "truth": {
+          "truth_state": "TRUE",
+          "evidence_ids": [
+            "EA"
+          ]
+        },
+        "input_digest": "d0b1e7a67ab03d58bd523016ff8a1882b1523fe0874ad7494d3d057d3d851159",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "B",
+        "revision": 5,
+        "context_ref": "INC-DEMO-G1:CTX:5",
+        "truth": {
+          "truth_state": "UNKNOWN",
+          "evidence_ids": []
+        },
+        "input_digest": "62bad3bb73ab54bad89ec421554dacb96dddfa58430d48936f4a4af3ec54ca81",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RESTORED_WITHOUT_EVIDENCE",
+        "revision": 6,
+        "context_ref": "INC-DEMO-G1:CTX:6",
+        "truth": {
+          "truth_state": "UNKNOWN",
+          "evidence_ids": []
+        },
+        "input_digest": "269d9d379e13eb60f64d58405a5c3dfcb625735499ba3088b375fda71ae83027",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RECONFIRMED",
+        "revision": 8,
+        "context_ref": "INC-DEMO-G1:CTX:6",
+        "truth": {
+          "truth_state": "TRUE",
+          "evidence_ids": [
+            "EA2"
+          ]
+        },
+        "input_digest": "39d83c2542bbee52ac3a02ededcd4a0f854ee0224a1d5e7d4607cb116ba46e6a",
+        "state": "QUALIFYING"
+      }
+    ],
+    "protected_transition_rejected": true,
+    "audit_chain_valid": true
+  },
+  "decision_trace": {
+    "status": "PASS_DECISION_TRACE",
+    "synthetic_only": true,
+    "development_cases": [
+      {
+        "case_id": "D01",
+        "pass": true,
+        "issue": "APPLICABLE",
+        "procedure": "DEMO-P01-v2",
+        "check": null
+      },
+      {
+        "case_id": "D02",
+        "pass": true,
+        "issue": "APPLICABLE",
+        "procedure": "DEMO-P02-v1",
+        "check": null
+      },
+      {
+        "case_id": "D03",
+        "pass": true,
+        "issue": "ESCALATE",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D04",
+        "pass": true,
+        "issue": "NEED_EVIDENCE",
+        "procedure": null,
+        "check": "CHK-01"
+      },
+      {
+        "case_id": "D05",
+        "pass": true,
+        "issue": "BLOCKED",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D06",
+        "pass": true,
+        "issue": "ESCALATE",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D07",
+        "pass": true,
+        "issue": "ESCALATE",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D08",
+        "pass": true,
+        "issue": "NEED_EVIDENCE",
+        "procedure": null,
+        "check": "CHK-02"
+      },
+      {
+        "case_id": "D09",
+        "pass": true,
+        "issue": "ESCALATE",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D10",
+        "pass": true,
+        "issue": "ESCALATE",
+        "procedure": null,
+        "check": null
+      },
+      {
+        "case_id": "D11",
+        "pass": true,
+        "issue": "APPLICABLE",
+        "procedure": "DEMO-P01-v2",
+        "check": null
+      },
+      {
+        "case_id": "D12",
+        "pass": true,
+        "issue": "APPLICABLE",
+        "procedure": "DEMO-P01-v2",
+        "check": null
+      }
+    ],
+    "development_passed": 12,
+    "development_total": 12,
+    "points": [
+      {
+        "label": "A",
+        "decision": {
+          "incident_id": "INC-DEMO-G2",
+          "revision": 6,
+          "corpus_version": "DEMO-CORPUS-v1",
+          "policy_version": "DEMO-POLICY-v1",
+          "entitlement_revision": 1,
+          "asset_revision": 1,
+          "issue": "APPLICABLE",
+          "applicable_procedure_version": "DEMO-P01-v2",
+          "candidate_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "guard_results": [
+            {
+              "guard_id": "G01",
+              "truth_state": "TRUE",
+              "reason_code": "PUBLISHED_INTEGRITY",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G02",
+              "truth_state": "TRUE",
+              "reason_code": "SCOPE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G03",
+              "truth_state": "TRUE",
+              "reason_code": "ROLE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G04",
+              "truth_state": "TRUE",
+              "reason_code": "PREDICATES_TRUE",
+              "evidence_ids": [
+                "EA1",
+                "EA2"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G05",
+              "truth_state": "TRUE",
+              "reason_code": "NO_CONFLICT",
+              "evidence_ids": [
+                "EA1",
+                "EA2"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G06",
+              "truth_state": "TRUE",
+              "reason_code": "FRESH_SNAPSHOT",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            }
+          ],
+          "next_check_id": null,
+          "reason_codes": [
+            "ALL_GUARDS_TRUE"
+          ],
+          "source_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "evaluated_at": "2026-12-04T09:20:00Z",
+          "input_digest": "d468b92f7c5f012979fcc1e487be6f2e79ef88f0b84f9ed6e521a666f09596d7",
+          "valid_until": "2026-12-04T09:25:00+00:00",
+          "decision_id": "D-4acd18559b71f658b85de57df00bcfeab38e6a957e5d88c86b5fb5a78017fff7"
+        },
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "B",
+        "decision": {
+          "incident_id": "INC-DEMO-G2",
+          "revision": 7,
+          "corpus_version": "DEMO-CORPUS-v1",
+          "policy_version": "DEMO-POLICY-v1",
+          "entitlement_revision": 1,
+          "asset_revision": 1,
+          "issue": "ESCALATE",
+          "applicable_procedure_version": null,
+          "candidate_refs": [],
+          "guard_results": [],
+          "next_check_id": null,
+          "reason_codes": [
+            "NO_AUTHORIZED_PROCEDURE"
+          ],
+          "source_refs": [],
+          "evaluated_at": "2026-12-04T09:20:00Z",
+          "input_digest": "2c0f908fde6f77c27503989037733b2df5698cfbe6df2a34ad7c920c9aab8b7f",
+          "valid_until": "2026-12-04T09:25:00+00:00",
+          "decision_id": "D-24e97677c8118d683ee4cc6193b83f7876ef44c3886a0c69ac652520262ef3a7"
+        },
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RESTORED_WITHOUT_EVIDENCE",
+        "decision": {
+          "incident_id": "INC-DEMO-G2",
+          "revision": 8,
+          "corpus_version": "DEMO-CORPUS-v1",
+          "policy_version": "DEMO-POLICY-v1",
+          "entitlement_revision": 1,
+          "asset_revision": 1,
+          "issue": "ESCALATE",
+          "applicable_procedure_version": null,
+          "candidate_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "guard_results": [
+            {
+              "guard_id": "G01",
+              "truth_state": "TRUE",
+              "reason_code": "PUBLISHED_INTEGRITY",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G02",
+              "truth_state": "TRUE",
+              "reason_code": "SCOPE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G03",
+              "truth_state": "TRUE",
+              "reason_code": "ROLE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G04",
+              "truth_state": "UNKNOWN",
+              "reason_code": "PREDICATES_UNKNOWN",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G05",
+              "truth_state": "TRUE",
+              "reason_code": "NO_CONFLICT",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G06",
+              "truth_state": "TRUE",
+              "reason_code": "FRESH_SNAPSHOT",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            }
+          ],
+          "next_check_id": null,
+          "reason_codes": [
+            "NO_AUTHORIZED_CHECK"
+          ],
+          "source_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "evaluated_at": "2026-12-04T09:20:00Z",
+          "input_digest": "7c5bf81cb6c9248baaaf7ac5b3e06e4ad101c13e1390ffab163e1c3ff6942e9b",
+          "valid_until": "2026-12-04T09:25:00+00:00",
+          "decision_id": "D-43195455da514351e1a0edd7c11fb9bbc0176866f1ff9304eeb432dbd04595ac"
+        },
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RECONFIRMED_C1",
+        "decision": {
+          "incident_id": "INC-DEMO-G2",
+          "revision": 10,
+          "corpus_version": "DEMO-CORPUS-v1",
+          "policy_version": "DEMO-POLICY-v1",
+          "entitlement_revision": 1,
+          "asset_revision": 1,
+          "issue": "NEED_EVIDENCE",
+          "applicable_procedure_version": null,
+          "candidate_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "guard_results": [
+            {
+              "guard_id": "G01",
+              "truth_state": "TRUE",
+              "reason_code": "PUBLISHED_INTEGRITY",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G02",
+              "truth_state": "TRUE",
+              "reason_code": "SCOPE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G03",
+              "truth_state": "TRUE",
+              "reason_code": "ROLE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G04",
+              "truth_state": "UNKNOWN",
+              "reason_code": "PREDICATES_UNKNOWN",
+              "evidence_ids": [
+                "EAR1"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G05",
+              "truth_state": "TRUE",
+              "reason_code": "NO_CONFLICT",
+              "evidence_ids": [
+                "EAR1"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G06",
+              "truth_state": "TRUE",
+              "reason_code": "FRESH_SNAPSHOT",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            }
+          ],
+          "next_check_id": "CHK-01",
+          "reason_codes": [
+            "AUTHORIZED_CHECK"
+          ],
+          "source_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            },
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S2"
+            }
+          ],
+          "evaluated_at": "2026-12-04T09:20:00Z",
+          "input_digest": "d20a55b386212ebf76fe52d003765368e6fa18dd6fb37f5eb5cc63619f8113c2",
+          "valid_until": "2026-12-04T09:25:00+00:00",
+          "decision_id": "D-9e5ff46b9add75039775abb93c2feafe6019558cc83ea469ff66215478b78110"
+        },
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RECONFIRMED_C2",
+        "decision": {
+          "incident_id": "INC-DEMO-G2",
+          "revision": 11,
+          "corpus_version": "DEMO-CORPUS-v1",
+          "policy_version": "DEMO-POLICY-v1",
+          "entitlement_revision": 1,
+          "asset_revision": 1,
+          "issue": "APPLICABLE",
+          "applicable_procedure_version": "DEMO-P01-v2",
+          "candidate_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "guard_results": [
+            {
+              "guard_id": "G01",
+              "truth_state": "TRUE",
+              "reason_code": "PUBLISHED_INTEGRITY",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G02",
+              "truth_state": "TRUE",
+              "reason_code": "SCOPE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G03",
+              "truth_state": "TRUE",
+              "reason_code": "ROLE_MATCH",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G04",
+              "truth_state": "TRUE",
+              "reason_code": "PREDICATES_TRUE",
+              "evidence_ids": [
+                "CHECK-E",
+                "EAR1"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G05",
+              "truth_state": "TRUE",
+              "reason_code": "NO_CONFLICT",
+              "evidence_ids": [
+                "CHECK-E",
+                "EAR1"
+              ],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            },
+            {
+              "guard_id": "G06",
+              "truth_state": "TRUE",
+              "reason_code": "FRESH_SNAPSHOT",
+              "evidence_ids": [],
+              "source_ref": {
+                "document_id": "DEMO-P01",
+                "version_id": "DEMO-P01-v2",
+                "section": "S1"
+              },
+              "evaluated_at": "2026-12-04T09:20:00Z"
+            }
+          ],
+          "next_check_id": null,
+          "reason_codes": [
+            "ALL_GUARDS_TRUE"
+          ],
+          "source_refs": [
+            {
+              "document_id": "DEMO-P01",
+              "version_id": "DEMO-P01-v2",
+              "section": "S1"
+            }
+          ],
+          "evaluated_at": "2026-12-04T09:20:00Z",
+          "input_digest": "f274b035ff0df8ceb140f526eb2dd328c9d1d5e3e752d3d6ae96f0766a78edd9",
+          "valid_until": "2026-12-04T09:25:00+00:00",
+          "decision_id": "D-fd95ca21095c3b6beb7a62f7c502aa3a9b2650be84bb34c0b1ccdea4545fb2f9"
+        },
+        "state": "QUALIFYING"
+      }
+    ],
+    "stale_decision_rejected": true,
+    "unproven_outcome_rejected": true,
+    "final_state": "RESOLVED_VERIFIED",
+    "audit_chain_valid": true
+  },
+  "synthetic_only": true,
+  "deferred": [
+    "G3 trusted identity, persistence, concurrency, separate grants and persistent audit",
+    "G4 PCM UI",
+    "G5 local AI",
+    "G6 independent reserved benchmark",
+    "G7 industrial offline release"
+  ],
+  "errors": []
+}

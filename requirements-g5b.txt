@@ -1,0 +1,4 @@
+# Install torch CPU separately (see README_GATE5B1.md).
+transformers==4.57.3
+huggingface-hub>=0.34,<1.0
+safetensors>=0.4.3,<1

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "minLength": 1
+    },
+    "required_truth": {
+      "enum": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN",
+        "CONFLICT"
+      ]
+    }
+  },
+  "required": [
+    "code",
+    "required_truth"
+  ],
+  "additionalProperties": false
+}

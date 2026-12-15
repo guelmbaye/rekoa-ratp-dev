@@ -1,0 +1,99 @@
+{
+  "release": "0.2.0",
+  "gate": 1,
+  "status": "PASS_GATE1",
+  "timestamp_utc": "2026-12-04T09:16:46.364010+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "package": {
+    "status": "PASS_PACKAGE",
+    "registered_files": 63,
+    "errors": []
+  },
+  "upstream": {
+    "status": "PASS_UPSTREAM_REPORTED_EVIDENCE",
+    "provenance": "OPERATOR_REPORTED_NOT_RERUN",
+    "unchanged_files": 38,
+    "gate0_full_status": "PASS_GATE0"
+  },
+  "test_counts": {
+    "gate0": 32,
+    "gate1": 47
+  },
+  "tests": {
+    "gate0": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_applicable_with_check (tests.unit.test_contracts.Contracts.test_applicable_with_check) ... ok\ntest_bad_check_reference (tests.unit.test_contracts.Contracts.test_bad_check_reference) ... ok\ntest_bad_digest (tests.unit.test_contracts.Contracts.test_bad_digest) ... ok\ntest_bad_section (tests.unit.test_contracts.Contracts.test_bad_section) ... ok\ntest_bad_source_hash (tests.unit.test_contracts.Contracts.test_bad_source_hash) ... ok\ntest_bad_truth (tests.unit.test_contracts.Contracts.test_bad_truth) ... ok\ntest_blocked_with_procedure (tests.unit.test_contracts.Contracts.test_blocked_with_procedure) ... ok\ntest_bool_not_integer (tests.unit.test_contracts.Contracts.test_bool_not_integer) ... ok\ntest_conflict_guard (tests.unit.test_contracts.Contracts.test_conflict_guard) ... ok\ntest_context_mismatch (tests.unit.test_contracts.Contracts.test_context_mismatch) ... ok\ntest_contract_examples (tests.unit.test_contracts.Contracts.test_contract_examples) ... ok\ntest_corpus (tests.unit.test_contracts.Contracts.test_corpus) ... ok\ntest_dev_suite (tests.unit.test_contracts.Contracts.test_dev_suite) ... ok\ntest_digest_changes (tests.unit.test_contracts.Contracts.test_digest_changes) ... ok\ntest_duplicate_dev_id (tests.unit.test_contracts.Contracts.test_duplicate_dev_id) ... ok\ntest_duplicate_evidence (tests.unit.test_contracts.Contracts.test_duplicate_evidence) ... ok\ntest_duplicate_procedure (tests.unit.test_contracts.Contracts.test_duplicate_procedure) ... ok\ntest_extra_field (tests.unit.test_contracts.Contracts.test_extra_field) ... ok\ntest_inactive_evidence (tests.unit.test_contracts.Contracts.test_inactive_evidence) ... ok\ntest_invalid_date (tests.unit.test_contracts.Contracts.test_invalid_date) ... ok\ntest_json_duplicate_keys (tests.unit.test_contracts.Contracts.test_json_duplicate_keys) ... ok\ntest_missing_field (tests.unit.test_contracts.Contracts.test_missing_field) ... ok\ntest_missing_guard (tests.unit.test_contracts.Contracts.test_missing_guard) ... ok\ntest_need_evidence_without_check (tests.unit.test_contracts.Contracts.test_need_evidence_without_check) ... ok\ntest_negative_revision (tests.unit.test_contracts.Contracts.test_negative_revision) ... ok\ntest_no_reserved_oracle_in_corpus (tests.unit.test_contracts.Contracts.test_no_reserved_oracle_in_corpus) ... ok\ntest_no_timezone (tests.unit.test_contracts.Contracts.test_no_timezone) ... ok\ntest_reserved_registry (tests.unit.test_contracts.Contracts.test_reserved_registry) ... ok\ntest_unconfirmed_evidence (tests.unit.test_contracts.Contracts.test_unconfirmed_evidence) ... ok\ntest_unknown_guard (tests.unit.test_contracts.Contracts.test_unknown_guard) ... ok\ntest_unknown_role (tests.unit.test_contracts.Contracts.test_unknown_role) ... ok\ntest_withdrawn_oracle (tests.unit.test_contracts.Contracts.test_withdrawn_oracle) ... ok\n\n----------------------------------------------------------------------\nRan 32 tests in 0.355s\n\nOK\n"
+    },
+    "gate1": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_ai_cannot_confirm (tests.unit.test_incident.IncidentTests.test_ai_cannot_confirm) ... ok\ntest_alias_not_exact_id (tests.unit.test_incident.IncidentTests.test_alias_not_exact_id) ... ok\ntest_ambiguous_alias (tests.unit.test_incident.IncidentTests.test_ambiguous_alias) ... ok\ntest_bad_role_rejected (tests.unit.test_incident.IncidentTests.test_bad_role_rejected) ... ok\ntest_case_insensitive_alias (tests.unit.test_incident.IncidentTests.test_case_insensitive_alias) ... ok\ntest_chain_detects_mutation (tests.unit.test_incident.IncidentTests.test_chain_detects_mutation) ... ok\ntest_chain_detects_truncation (tests.unit.test_incident.IncidentTests.test_chain_detects_truncation) ... ok\ntest_confirm_asset (tests.unit.test_incident.IncidentTests.test_confirm_asset) ... ok\ntest_confirmed_provenance_and_contract (tests.unit.test_incident.IncidentTests.test_confirmed_provenance_and_contract) ... ok\ntest_context_aba (tests.unit.test_incident.IncidentTests.test_context_aba) ... ok\ntest_contradiction (tests.unit.test_incident.IncidentTests.test_contradiction) ... ok\ntest_correction_preserves_old (tests.unit.test_incident.IncidentTests.test_correction_preserves_old) ... ok\ntest_direct_confirmation_rejected (tests.unit.test_incident.IncidentTests.test_direct_confirmation_rejected) ... ok\ntest_direct_outcome_evidence_rejected (tests.unit.test_incident.IncidentTests.test_direct_outcome_evidence_rejected) ... ok\ntest_duplicate_begin (tests.unit.test_incident.IncidentTests.test_duplicate_begin) ... ok\ntest_duplicate_confirmation_event (tests.unit.test_incident.IncidentTests.test_duplicate_confirmation_event) ... ok\ntest_duplicate_evidence (tests.unit.test_incident.IncidentTests.test_duplicate_evidence) ... ok\ntest_entitlement_snapshot_changes_digest (tests.unit.test_incident.IncidentTests.test_entitlement_snapshot_changes_digest) ... ok\ntest_extract_lineage (tests.unit.test_incident.IncidentTests.test_extract_lineage) ... ok\ntest_extract_requires_model (tests.unit.test_incident.IncidentTests.test_extract_requires_model) ... ok\ntest_extract_requires_parent (tests.unit.test_incident.IncidentTests.test_extract_requires_parent) ... ok\ntest_false_not_unknown (tests.unit.test_incident.IncidentTests.test_false_not_unknown) ... ok\ntest_future_observation (tests.unit.test_incident.IncidentTests.test_future_observation) ... ok\ntest_hypothesis_not_authority (tests.unit.test_incident.IncidentTests.test_hypothesis_not_authority) ... ok\ntest_hypothesis_unconfirmed_ref (tests.unit.test_incident.IncidentTests.test_hypothesis_unconfirmed_ref) ... ok\ntest_input_contract (tests.unit.test_incident.IncidentTests.test_input_contract) ... ok\ntest_invalid_correction_atomic (tests.unit.test_incident.IncidentTests.test_invalid_correction_atomic) ... ok\ntest_invalid_timestamp (tests.unit.test_incident.IncidentTests.test_invalid_timestamp) ... ok\ntest_no_ai_report (tests.unit.test_incident.IncidentTests.test_no_ai_report) ... ok\ntest_no_proposal_while_open (tests.unit.test_incident.IncidentTests.test_no_proposal_while_open) ... ok\ntest_non_boolean_unknown (tests.unit.test_incident.IncidentTests.test_non_boolean_unknown) ... ok\ntest_null_unknown (tests.unit.test_incident.IncidentTests.test_null_unknown) ... ok\ntest_old_proposal_cannot_confirm (tests.unit.test_incident.IncidentTests.test_old_proposal_cannot_confirm) ... ok\ntest_open_report (tests.unit.test_incident.IncidentTests.test_open_report) ... ok\ntest_open_to_qualifying (tests.unit.test_incident.IncidentTests.test_open_to_qualifying) ... ok\ntest_proposal_is_not_evidence_for_guard (tests.unit.test_incident.IncidentTests.test_proposal_is_not_evidence_for_guard) ... ok\ntest_protected_transitions (tests.unit.test_incident.IncidentTests.test_protected_transitions) ... ok\ntest_reader_cannot_confirm (tests.unit.test_incident.IncidentTests.test_reader_cannot_confirm) ... ok\ntest_reconfirm_proposal (tests.unit.test_incident.IncidentTests.test_reconfirm_proposal) ... ok\ntest_reject_parent_of_active_extraction (tests.unit.test_incident.IncidentTests.test_reject_parent_of_active_extraction) ... ok\ntest_reject_proposal (tests.unit.test_incident.IncidentTests.test_reject_proposal) ... ok\ntest_snapshot_isolation (tests.unit.test_incident.IncidentTests.test_snapshot_isolation) ... ok\ntest_source_missing (tests.unit.test_incident.IncidentTests.test_source_missing) ... ok\ntest_stale_revision (tests.unit.test_incident.IncidentTests.test_stale_revision) ... ok\ntest_time_goes_back (tests.unit.test_incident.IncidentTests.test_time_goes_back) ... ok\ntest_unknown_alias (tests.unit.test_incident.IncidentTests.test_unknown_alias) ... ok\ntest_withdraw_confirmation (tests.unit.test_incident.IncidentTests.test_withdraw_confirmation) ... ok\n\n----------------------------------------------------------------------\nRan 47 tests in 1.306s\n\nOK\n"
+    }
+  },
+  "domain_trace": {
+    "status": "PASS_DOMAIN_TRACE",
+    "synthetic_only": true,
+    "points": [
+      {
+        "label": "A",
+        "revision": 4,
+        "context_ref": "INC-DEMO-G1:CTX:2",
+        "truth": {
+          "truth_state": "TRUE",
+          "evidence_ids": [
+            "EA"
+          ]
+        },
+        "input_digest": "d0b1e7a67ab03d58bd523016ff8a1882b1523fe0874ad7494d3d057d3d851159",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "B",
+        "revision": 5,
+        "context_ref": "INC-DEMO-G1:CTX:5",
+        "truth": {
+          "truth_state": "UNKNOWN",
+          "evidence_ids": []
+        },
+        "input_digest": "62bad3bb73ab54bad89ec421554dacb96dddfa58430d48936f4a4af3ec54ca81",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RESTORED_WITHOUT_EVIDENCE",
+        "revision": 6,
+        "context_ref": "INC-DEMO-G1:CTX:6",
+        "truth": {
+          "truth_state": "UNKNOWN",
+          "evidence_ids": []
+        },
+        "input_digest": "269d9d379e13eb60f64d58405a5c3dfcb625735499ba3088b375fda71ae83027",
+        "state": "QUALIFYING"
+      },
+      {
+        "label": "A_RECONFIRMED",
+        "revision": 8,
+        "context_ref": "INC-DEMO-G1:CTX:6",
+        "truth": {
+          "truth_state": "TRUE",
+          "evidence_ids": [
+            "EA2"
+          ]
+        },
+        "input_digest": "39d83c2542bbee52ac3a02ededcd4a0f854ee0224a1d5e7d4607cb116ba46e6a",
+        "state": "QUALIFYING"
+      }
+    ],
+    "protected_transition_rejected": true,
+    "audit_chain_valid": true
+  },
+  "synthetic_only": true,
+  "deferred": [
+    "G2 runtime authorization and outcome verification",
+    "G3 trusted identity, database, concurrency and persistent audit",
+    "G6 independent reserved benchmark",
+    "G7 offline deployment and full network validation"
+  ],
+  "errors": []
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "OPERATOR_REPORTED_NOT_RERUN",
+  "report_sha256": "38ecebfcec49641c7cce59f042c6727ec22e22bf67761943e350e7940919947c",
+  "source": "JSON after Get-Content in operator console, excluding session tokens"
+}

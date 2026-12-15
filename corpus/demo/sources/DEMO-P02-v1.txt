@@ -1,0 +1,7 @@
+DEMO — FICTIF — NON OPÉRATIONNEL
+
+[S1]
+Contexte DEMO-B, scope B, rôle R-B. C1 et C3 doivent être vrais.
+
+[S2]
+CHK-02 : confirmation documentaire de C3 si C1 est vrai.

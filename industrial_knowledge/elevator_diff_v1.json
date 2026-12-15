@@ -1,0 +1,168 @@
+{
+  "version": "ELEVATOR-DIFFERENTIATION-1",
+  "family": "ELEVATOR",
+  "scope": "Training-only report patterns, not causal or mutually exclusive; no physical inspection, no authority.",
+  "sources": {
+    "OTIS": {
+      "publisher": "Otis UK",
+      "title": "Learn how to identify problems with your building's lift",
+      "url": "https://www.otis.com/en/uk/w/learn-how-to-identify-problems-with-your-building-s-elevator",
+      "accessed": "2026-12-05",
+      "kind": "PUBLIC_MANUFACTURER_GUIDANCE"
+    },
+    "MTA": {
+      "publisher": "Transit Lab NYC",
+      "title": "Elevator and escalator outages",
+      "url": "https://docs.transitlab.nyc/datasets/elevator-outages/",
+      "accessed": "2026-12-05",
+      "kind": "PUBLIC_FEED_DOCUMENTATION"
+    },
+    "KONE": {
+      "publisher": "KONE Distributors",
+      "title": "Living the Chinese dream",
+      "url": "https://distributors.kone.com/ru/stories-and-references/references/living-the-chinese-dream.aspx",
+      "accessed": "2026-12-06",
+      "kind": "PUBLIC_MANUFACTURER_CASE_REPORT"
+    }
+  },
+  "questions": [
+    {
+      "id": "safety",
+      "label": "Le signalement disponible mentionne-t-il une personne bloquée ou un danger immédiat ?",
+      "component": "Situation de sécurité"
+    },
+    {
+      "id": "door",
+      "label": "Le compte rendu disponible mentionne-t-il une anomalie de porte (ouverture, fermeture ou alignement) ?",
+      "component": "Système de portes"
+    },
+    {
+      "id": "power",
+      "label": "Une interruption d’alimentation est-elle explicitement signalée dans un compte rendu disponible ?",
+      "component": "Alimentation"
+    },
+    {
+      "id": "noise",
+      "label": "Un bruit inhabituel pendant le déplacement est-il mentionné dans le signalement disponible ?",
+      "component": "Parties mécaniques en mouvement"
+    },
+    {
+      "id": "level",
+      "label": "Un écart de niveau cabine-palier est-il mentionné dans un compte rendu disponible ?",
+      "component": "Nivellement"
+    },
+    {
+      "id": "stop",
+      "label": "Un arrêt inattendu est-il explicitement mentionné dans le signalement disponible ?",
+      "component": "Arrêt et dispositifs de protection"
+    },
+    {
+      "id": "obstruction",
+      "label": "Un compte rendu existant mentionne-t-il explicitement un obstacle au niveau des portes ?",
+      "component": "Portes — obstacle rapporté"
+    },
+    {
+      "id": "misalignment",
+      "label": "Un compte rendu existant mentionne-t-il explicitement un défaut d’alignement des portes ?",
+      "component": "Portes — alignement rapporté"
+    }
+  ],
+  "domains": [
+    {
+      "id": "DOOR",
+      "question": "door",
+      "label": "Anomalie du système de portes",
+      "component": "Portes",
+      "source": "OTIS",
+      "section": "Doors that are misaligned when opening or closing.",
+      "fact": "Le constructeur identifie les anomalies d’ouverture, de fermeture et d’alignement des portes parmi les problèmes rencontrés.",
+      "limit": "Un symptôme de porte ne localise pas le composant défaillant."
+    },
+    {
+      "id": "POWER",
+      "question": "power",
+      "label": "Perturbation d’alimentation rapportée",
+      "component": "Alimentation",
+      "source": "OTIS",
+      "section": "Older lifts are more susceptible to failure than new lifts.",
+      "fact": "Les interruptions électriques figurent parmi les difficultés évoquées par le constructeur.",
+      "limit": "Une interruption signalée ne démontre ni la cause interne ni la réparation."
+    },
+    {
+      "id": "MOTION",
+      "question": "noise",
+      "label": "Anomalie mécanique possible",
+      "component": "Ensemble en mouvement",
+      "source": "OTIS",
+      "section": "Noisy trips",
+      "fact": "Un bruit inhabituel peut être un signe de problème nécessitant une expertise de maintenance.",
+      "limit": "Le bruit ne suffit pas à identifier une pièce ou un mécanisme causal."
+    },
+    {
+      "id": "LEVEL",
+      "question": "level",
+      "label": "Anomalie de nivellement rapportée",
+      "component": "Interface cabine-palier",
+      "source": "OTIS",
+      "section": "Step between lift and floor",
+      "fact": "Un décalage entre cabine et palier représente un risque pour les usagers.",
+      "limit": "Le décalage ne prouve pas la cause de l’écart."
+    },
+    {
+      "id": "STOP",
+      "question": "stop",
+      "label": "Arrêt inattendu à qualifier",
+      "component": "Contrôle et protections",
+      "source": "OTIS",
+      "section": "Sudden equipment shutdowns",
+      "fact": "Des dispositifs de protection peuvent interrompre le fonctionnement lorsqu’un problème est détecté.",
+      "limit": "Un arrêt ne démontre pas qu’une protection particulière a déclenché."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "DOOR_OBSTRUCTION",
+      "label": "Anomalie de porte avec obstacle rapporté",
+      "requires": {
+        "door": "PRESENT",
+        "obstruction": "PRESENT"
+      },
+      "source": "KONE",
+      "section": "Maintenance technician account",
+      "limit": "La coexistence des mentions ne prouve pas que l’obstacle cause la panne."
+    },
+    {
+      "id": "DOOR_ALIGNMENT",
+      "label": "Anomalie de porte avec défaut d’alignement rapporté",
+      "requires": {
+        "door": "PRESENT",
+        "misalignment": "PRESENT"
+      },
+      "source": "OTIS",
+      "section": "Doors that are misaligned when opening or closing.",
+      "limit": "Le signalement ne désigne pas une pièce défaillante."
+    },
+    {
+      "id": "DOOR_UNSPECIFIED",
+      "label": "Anomalie de porte sans obstacle ni défaut d’alignement rapportés",
+      "requires": {
+        "door": "PRESENT",
+        "obstruction": "ABSENT_REPORTED",
+        "misalignment": "ABSENT_REPORTED"
+      },
+      "source": "OTIS",
+      "section": "Doors that are misaligned when opening or closing.",
+      "limit": "Profil de tri proposé par ENTSI ; les absences rapportées ne prouvent pas l’absence de défaut."
+    },
+    {
+      "id": "SUPPLY_REPORT",
+      "label": "Interruption d’alimentation rapportée",
+      "requires": {
+        "power": "PRESENT"
+      },
+      "source": "OTIS",
+      "section": "Older lifts are more susceptible to failure than new lifts.",
+      "limit": "Une interruption rapportée peut coexister avec d’autres anomalies ; elle ne constitue pas un diagnostic causal."
+    }
+  ]
+}

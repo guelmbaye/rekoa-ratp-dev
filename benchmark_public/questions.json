@@ -1,0 +1,98 @@
+[
+  {
+    "id": "P01",
+    "query": "Quel incident a perturbé deux lignes à Casablanca le 5 mai 2025 ?"
+  },
+  {
+    "id": "P02",
+    "query": "Que sait-on de la panne de la ligne 3 en décembre 2025 ?"
+  },
+  {
+    "id": "P03",
+    "query": "Quels événements météorologiques ont affecté le tramway casablancais en février 2026 ?"
+  },
+  {
+    "id": "P04",
+    "query": "Le trafic a-t-il été annoncé rétabli après les intempéries du 8 février 2026 ?"
+  },
+  {
+    "id": "P05",
+    "query": "Quel événement extérieur au périmètre de RATP Dev a causé une perturbation le 13 novembre 2026 ?"
+  },
+  {
+    "id": "P06",
+    "query": "Comment l’opérateur a-t-il annoncé la prise en charge de cet incident du 13 novembre ?"
+  },
+  {
+    "id": "P07",
+    "query": "Pourquoi tester le rétablissement du service nominal avant la mise en exploitation des lignes T3 et T4 ?"
+  },
+  {
+    "id": "P08",
+    "query": "Quels renseignements permettent de localiser précisément un ascenseur en panne lors d’un signalement RATP ?"
+  },
+  {
+    "id": "P09",
+    "query": "Quelle proportion des nouveaux défauts était dépourvue d’ordre de travail lors de l’audit NYCT de 2017 ?"
+  },
+  {
+    "id": "P10",
+    "query": "Quel défaut de suivi des réparations relève l’audit new-yorkais de 2017 ?"
+  },
+  {
+    "id": "P11",
+    "query": "Pourquoi les indicateurs de disponibilité des ascenseurs étaient-ils contestés en 2010 ?"
+  },
+  {
+    "id": "P12",
+    "query": "Le rapport Issy-les-Moulineaux confirme-t-il une panne radio certaine ?"
+  },
+  {
+    "id": "P13",
+    "query": "Quel rapport insiste sur la conservation de la mémoire documentaire pendant une réorganisation ?"
+  },
+  {
+    "id": "P14",
+    "query": "Les données MTA de retards sont-elles des fiches individuelles de réparation ?"
+  },
+  {
+    "id": "P15",
+    "query": "Which public report mentions missing work orders for newly identified defects?"
+  },
+  {
+    "id": "P16",
+    "query": "Which source discusses corporate memory during organisational change?"
+  },
+  {
+    "id": "P17",
+    "query": "Which Casablanca event was attributed to an external contractor’s works?"
+  },
+  {
+    "id": "P18",
+    "query": "Quel document présente des perturbations liées à une rame et pas une reprise confirmée, en mai 2025 ?"
+  },
+  {
+    "id": "P19",
+    "query": "Quel est le numéro de procédure interne RATP Dev pour intervenir sur la rame du 5 mai 2025 ?"
+  },
+  {
+    "id": "P20",
+    "query": "Qui a signé le procès-verbal de remise en service après les intempéries de février 2026 ?"
+  },
+  {
+    "id": "P21",
+    "query": "Quelle était la durée exacte de la panne de la ligne 3 du 18 décembre 2025 ?"
+  },
+  {
+    "id": "P22",
+    "query": "Quelle habilitation PCM autorise un agent à effectuer une intervention à Casablanca ?"
+  },
+  {
+    "id": "P23",
+    "query": "Quel est le numéro de série de la rame impliquée le 5 mai 2025 ?"
+  },
+  {
+    "id": "P24",
+    "query": "Combien de minutes REKOA aurait-il économisées le 13 novembre 2026 ?"
+  }
+]

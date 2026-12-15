@@ -1,0 +1,18 @@
+# Disposable local development database. Requires a locally available digest-pinned image.
+services:
+  postgres:
+    image: ${REKOA_POSTGRES_IMAGE:?Set a locally available PostgreSQL image by digest}
+    pull_policy: never
+    profiles: [dev]
+    environment:
+      POSTGRES_DB: rekoa_demo
+      POSTGRES_USER: rekoa_demo
+      POSTGRES_PASSWORD: ${REKOA_DEV_DB_PASSWORD:?Set a local development password}
+    volumes:
+      - demo_data:/var/lib/postgresql/data
+    networks: [isolated]
+networks:
+  isolated:
+    internal: true
+volumes:
+  demo_data:

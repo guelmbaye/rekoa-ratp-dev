@@ -1,0 +1,192 @@
+[
+  {
+    "document_id": "PUB-CASA-20250505",
+    "version_id": "PUB-CASA-20250505-snapshot1",
+    "publisher": "H24info (communiqué Casa Transports rapporté)",
+    "publication_date": "2025-05-05",
+    "url": "https://h24info.ma/maroc/casablanca-la-circulation-du-tramway-interrompue-a-cause-dune-panne-technique/",
+    "source_type": "PRESS_ATTRIBUTED",
+    "locator": "Article, corps du texte",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nLe 5 mai 2025, une panne technique sur une rame du tramway de Casablanca a interrompu la ligne 2. Casa Transports indique que la ligne 1 est également affectée indirectement. Les équipes techniques sont mobilisées ; le communiqué cité ne confirme pas la réparation achevée.\n",
+    "sha256": "55501866b0592200b38755724ff789d17903e13c03388bfe78e7102c360cb437"
+  },
+  {
+    "document_id": "PUB-CASA-20251218",
+    "version_id": "PUB-CASA-20251218-snapshot1",
+    "publisher": "Le Site Info",
+    "publication_date": "2025-12-18",
+    "url": "https://www.lesiteinfo.com/maroc/662474-casablanca-une-panne-technique-bloque-la-ligne-3-du-tramway.html",
+    "source_type": "PRESS",
+    "locator": "Article, corps du texte",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nLe 18 décembre 2025, Le Site Info rapporte un incident technique affectant une rame de la ligne 3 à Casablanca. Le trafic est temporairement limité et les équipes de maintenance sont mobilisées. L'article ne fournit pas de preuve de remise en service complète.\n",
+    "sha256": "dd388a6eccccc9c3382cee9e7499c173b46ba9ed6d76fac296085601110bb521"
+  },
+  {
+    "document_id": "PUB-CASA-20260208",
+    "version_id": "PUB-CASA-20260208-snapshot1",
+    "publisher": "Le360",
+    "publication_date": "2026-02-08",
+    "url": "https://fr.le360.ma/societe/intemperies-a-casablanca-la-circulation-du-tramway-perturbee-par-des-inondations-localisees_MV3RNRS5IJBPNEI7JGIHRNGN4E/",
+    "source_type": "PRESS_ATTRIBUTED",
+    "locator": "Article, paragraphes sur la perturbation et Retour à la normale",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1",
+      "S2"
+    ],
+    "text": "[S1]\nLe 8 février 2026, Le360 rapporte une interruption temporaire de la circulation du tramway T1 à Casablanca après une accumulation d'eaux pluviales. Une responsable de la maintenance confirme la perturbation.\n\n[S2]\nSelon les informations de la société chargée de la maintenance rapportées par Le360 le 8 février 2026, le trafic T1 a repris normalement après les opérations de remise en état et de sécurisation. Il s'agit d'une annonce de service, pas d'un dossier de réception technique.\n",
+    "sha256": "9d8907f6420a9fbc03bafa4c4267700d717ab377e9cac6aa905715747378cb1f"
+  },
+  {
+    "document_id": "PUB-CASA-20261113",
+    "version_id": "PUB-CASA-20261113-snapshot1",
+    "publisher": "Le360 (communiqué RATP Dev rapporté)",
+    "publication_date": "2026-11-13",
+    "url": "https://fr.le360.ma/societe/casablanca-des-travaux-realises-par-un-tiers-perturbent-les-lignes-t1-et-t2-du-tramway_JNV5S3JJK5GVXFQ5SRVLP5IK3A/",
+    "source_type": "PRESS_ATTRIBUTED",
+    "locator": "Article, corps du texte",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1",
+      "S2"
+    ],
+    "text": "[S1]\nLe 13 novembre 2026, RATP Dev attribue, selon Le360, des perturbations des lignes T1 et T2 de Casablanca à des travaux réalisés par un tiers hors de son périmètre. Un équipement a été endommagé.\n\n[S2]\nRATP Dev annonce des interventions d'urgence et une coordination avec les parties concernées. De nouvelles informations seront communiquées une fois confirmées. Cette communication ne constitue ni une preuve de réparation finale ni une habilitation d'intervention.\n",
+    "sha256": "cb91f3433934dd3c8890379711d26215b9d8c9ee79071a77c30fe339bebee13d"
+  },
+  {
+    "document_id": "PUB-CASA-ESSAIS",
+    "version_id": "PUB-CASA-ESSAIS-snapshot1",
+    "publisher": "Commune de Casablanca",
+    "publication_date": "2024-02-19",
+    "url": "https://www.casablancacity.ma/fr/actualite/1701/demarrage-des-essais-densemble-des-lignes-t3-et-t4-du-tramway-de-casablanca",
+    "source_type": "OFFICIAL",
+    "locator": "Paragraphes introductifs",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nLes essais d'ensemble des lignes T3 et T4 du tramway de Casablanca commencent le 19 février 2024. La commune décrit trois objectifs : fonctionnement global, exploitabilité et résilience, dont la capacité de rétablir le service nominal après une perturbation dans un délai acceptable.\n",
+    "sha256": "1c41bb086c99280288bdae2d59007047043f722b8c419ba851b0e84b59231183"
+  },
+  {
+    "document_id": "PUB-RATP-ACCESS",
+    "version_id": "PUB-RATP-ACCESS-snapshot1",
+    "publisher": "RATP",
+    "publication_date": "2026-08-27",
+    "url": "https://www.ratp.fr/aide-contact/questions/preparer-mon-trajet/information-trafic/signaler-probleme-accessibilite",
+    "source_type": "OFFICIAL",
+    "locator": "Conseils aux voyageurs, page modifiée le 27 août 2026",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nPour signaler un problème d'accessibilité, par exemple un ascenseur indisponible, RATP demande aux voyageurs de renseigner la date, l'heure, la ligne, la station, l'équipement et son emplacement précis afin de faciliter le traitement. Cette page publique concerne le réseau RATP, pas l'annuaire interne de Casablanca.\n",
+    "sha256": "62e9d1fb9477c9b99e6b1f9aaff8c5e98a5bab45ac7e27c08fb56ee683f88817"
+  },
+  {
+    "document_id": "PUB-NYCT-AUDIT2017",
+    "version_id": "PUB-NYCT-AUDIT2017-snapshot1",
+    "publisher": "NYC Comptroller",
+    "publication_date": "2017-05-01",
+    "url": "https://comptroller.nyc.gov/reports/audit-report-on-the-new-york-city-transits-efforts-to-inspect-and-repair-elevators-and-escalators/",
+    "source_type": "OFFICIAL_AUDIT",
+    "locator": "MD16-103A, Executive Summary; Audit Findings; Audit Recommendations",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1",
+      "S2"
+    ],
+    "text": "[S1]\nL'audit 2017 des ascenseurs et escaliers mécaniques de NYCT indique que près d'un quart des listes de contrôle échantillonnées n'étaient pas correctement complétées. En moyenne, un défaut nouveau sur quatre n'avait pas donné lieu à l'ordre de travail requis.\n\n[S2]\nL'audit constate l'absence d'un mécanisme permettant de suivre quand, ou même si, les défauts associés aux ordres de travail sont corrigés. Il recommande d'enregistrer les réparations et leurs dates avant la clôture des ordres de travail.\n",
+    "sha256": "0de07fad34eb6b8b667d28dcfb50c5e0fe0128665abb3a6b96977f486b6d01b8"
+  },
+  {
+    "document_id": "PUB-NYCT-AUDIT2010",
+    "version_id": "PUB-NYCT-AUDIT2010-snapshot1",
+    "publisher": "NYC Comptroller",
+    "publication_date": "2010-07-23",
+    "url": "https://comptroller.nyc.gov/reports/audit-report-on-new-york-city-transit-efforts-to-inspect-repair-and-maintain-elevators-and-escalators/",
+    "source_type": "OFFICIAL_AUDIT",
+    "locator": "MJ10-065A, Audit Findings and Conclusions",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nL'audit NYCT publié en 2010 constate que des indisponibilités ne sont pas inscrites dans EERMS et que la conservation des justificatifs des travaux de maintenance et de réparation n'est pas garantie. Les statistiques de disponibilité peuvent donc manquer de fiabilité.\n",
+    "sha256": "6cb040f30111a53e1a8827eef4d32d45e70ac49058c9bf4d3e7eda21e28b23b7"
+  },
+  {
+    "document_id": "PUB-BEATT-ISSY",
+    "version_id": "PUB-BEATT-ISSY-snapshot1",
+    "publisher": "BEA-TT",
+    "publication_date": "2021-02-26",
+    "url": "https://www.bea-tt.developpement-durable.gouv.fr/rapport-d-enquete-sur-la-collision-de-deux-rames-a1045.html?lang=fr",
+    "source_type": "OFFICIAL_INVESTIGATION",
+    "locator": "Synthèse publique, facteurs et domaines de recommandations",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nL'enquête BEA-TT relative à la collision de tramways du 11 février 2019 à Issy-les-Moulineaux mentionne un possible dysfonctionnement radio. Les recommandations couvrent la fiabilité de la communication et le retour d'expérience intégrant les facteurs humains et organisationnels. Le dysfonctionnement est présenté comme possible, non comme une certitude.\n",
+    "sha256": "4c68bfb7a5d84d4396829d108f82a778a64f7fb3e0e12cfa3812f7862ee73660"
+  },
+  {
+    "document_id": "PUB-RAIB-2022",
+    "version_id": "PUB-RAIB-2022-snapshot1",
+    "publisher": "RAIB",
+    "publication_date": "2022-08-25",
+    "url": "https://www.gov.uk/government/news/report-082022-collision-between-a-tram-and-a-cyclist-near-audenshaw-tram-stop",
+    "source_type": "OFFICIAL_INVESTIGATION",
+    "locator": "Rapport 08/2022, Recommendations",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nLa synthèse RAIB du rapport 08/2022 recommande notamment une revue de la fiabilité et de la maintenance de certains équipements des tramways de Manchester. Elle rappelle également la nécessité de transmettre la mémoire organisationnelle, les documents et les dossiers lors des changements d'organisation.\n",
+    "sha256": "f299649689fd41972a1043ffcbaa46f2352b33f08df191af9461906fb2fe4c39"
+  },
+  {
+    "document_id": "PUB-MTA-DELAY",
+    "version_id": "PUB-MTA-DELAY-snapshot1",
+    "publisher": "New York State / MTA",
+    "publication_date": null,
+    "url": "https://data.ny.gov/Transportation/MTA-Subway-Delay-Causing-Incidents-Beginning-2020/g937-7k7c",
+    "source_type": "OFFICIAL_DATASET_METADATA",
+    "locator": "Description du jeu de données, pas les lignes CSV",
+    "accessed": "2026-12-05",
+    "content_type": "ATTRIBUTED_PARAPHRASE_NOT_ORIGINAL",
+    "authorization": false,
+    "sections": [
+      "S1"
+    ],
+    "text": "[S1]\nLe jeu MTA Subway Delay-Causing Incidents: Beginning 2020 compte les incidents générateurs de retards par ligne, type de jour et catégorie ou sous-catégorie. L'infrastructure et les équipements font partie des catégories. Ces données agrégées ne sont pas des dossiers de maintenance individuels.\n",
+    "sha256": "477332c850b95a085337d57aef95c6cdffdba6e092a3249c537b1144e15eafd3"
+  }
+]
